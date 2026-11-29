@@ -1,0 +1,23 @@
+{
+  "centre": {
+    "lat": 50.0281125,
+    "lon": 36.3346215
+  },
+  "building_id": "case/kharkiv_epicentr",
+  "claimed_date": "2024-05-25",
+  "cached": true,
+  "example": "kharkiv_epicentr",
+  "needs_confirm": false,
+  "passes_total": 37,
+  "passes_to_fetch": 0,
+  "pictures_to_fetch": 0,
+  "units_estimated": 0.0,
+  "seconds_estimated": 5,
+  "units_used_month": 59.5,
+  "units_budget_month": 400.0,
+  "units_left_month": 340.5,
+  "units_check_limit": 100.0,
+  "allowed": true,
+  "refusal": null,
+  "usage_note": "Counted by this service in its cache folder for the calendar month (UTC); units spent with the same login elsewhere are not included."
+}

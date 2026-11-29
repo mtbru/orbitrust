@@ -1,0 +1,104 @@
+{
+  "generated_utc": "2026-11-28T09:00:00Z",
+  "scorer": "departure",
+  "cases": [
+    {
+      "key": "kharkiv_epicentr",
+      "name": "Epicentr K hypermarket, Kharkiv",
+      "event_date": "2024-05-25",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    },
+    {
+      "key": "mukachevo_flex",
+      "name": "Flex electronics plant, Mukachevo (main building)",
+      "event_date": "2025-08-21",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    },
+    {
+      "key": "mariupol_theatre",
+      "name": "Drama Theatre, Mariupol",
+      "event_date": "2022-03-16",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    },
+    {
+      "key": "kremenchuk_amstor",
+      "name": "Amstor shopping centre, Kremenchuk",
+      "event_date": "2022-06-27",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    },
+    {
+      "key": "dnipro_atb_rc7",
+      "name": "ATB distribution centre near Dnipro (candidate site RC7, Slobozhanske)",
+      "event_date": "2026-06-03",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    },
+    {
+      "key": "dnipro_peremohy118",
+      "name": "Apartment block, Naberezhna Peremohy 118, Dnipro",
+      "event_date": "2023-01-14",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    },
+    {
+      "key": "ternopil_stusa8",
+      "name": "Apartment block, vul. Stusa 8, Ternopil",
+      "event_date": "2025-11-19",
+      "verdict": null,
+      "all_track_hours": null,
+      "same_track_hours": null,
+      "contains_date": null,
+      "status": "not run yet"
+    }
+  ],
+  "summary": {
+    "cases": 7,
+    "run": 0,
+    "contains_date": null,
+    "median_hours": null
+  },
+  "comparison": [
+    {
+      "scorer": "departure",
+      "split": "not agreed yet",
+      "n_damaged": 0,
+      "n_undamaged": 0,
+      "precision": null,
+      "recall": null,
+      "false_alarm_rate": null,
+      "median_bracket_hours": null
+    },
+    {
+      "scorer": "cnn",
+      "split": "not agreed yet",
+      "n_damaged": 0,
+      "n_undamaged": 0,
+      "precision": null,
+      "recall": null,
+      "false_alarm_rate": null,
+      "median_bracket_hours": null
+    }
+  ]
+}

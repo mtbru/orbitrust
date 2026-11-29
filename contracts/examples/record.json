@@ -1,0 +1,15 @@
+{
+  "record_id": "r-example-0001",
+  "claim_id": "demo-0001",
+  "label": "Example only: Epicentr K, Heroiv Pratsi St, Kharkiv",
+  "building_id": "case/kharkiv_epicentr",
+  "verdict": "supported",
+  "issued_utc": "2026-11-28T20:00:14.023275Z",
+  "signed": true,
+  "timestamped": true,
+  "files": [
+    "manifest.json",
+    "manifest.sig",
+    "manifest.tsr"
+  ]
+}

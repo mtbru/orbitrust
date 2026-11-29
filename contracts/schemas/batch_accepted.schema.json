@@ -1,0 +1,23 @@
+{
+  "properties": {
+    "batch_id": {
+      "title": "Batch Id",
+      "type": "string"
+    },
+    "job_id": {
+      "title": "Job Id",
+      "type": "string"
+    },
+    "claims": {
+      "title": "Claims",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "batch_id",
+    "job_id",
+    "claims"
+  ],
+  "title": "BatchAccepted",
+  "type": "object"
+}

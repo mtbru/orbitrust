@@ -1,0 +1,86 @@
+{
+  "$defs": {
+    "Pin": {
+      "description": "A point on the map in EPSG:4326.",
+      "properties": {
+        "lat": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Lon",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lat",
+        "lon"
+      ],
+      "title": "Pin",
+      "type": "object"
+    }
+  },
+  "description": "A building outline as GeoJSON in EPSG:4326.",
+  "properties": {
+    "building_id": {
+      "title": "Building Id",
+      "type": "string"
+    },
+    "area_m2": {
+      "title": "Area M2",
+      "type": "number"
+    },
+    "centroid": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Pin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "tags": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "default": {},
+      "title": "Tags",
+      "type": "object"
+    },
+    "footprint": {
+      "additionalProperties": true,
+      "title": "Footprint",
+      "type": "object"
+    },
+    "excluded": {
+      "default": false,
+      "title": "Excluded",
+      "type": "boolean"
+    },
+    "excluded_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Excluded Reason"
+    }
+  },
+  "required": [
+    "building_id",
+    "area_m2",
+    "footprint"
+  ],
+  "title": "Footprint",
+  "type": "object"
+}

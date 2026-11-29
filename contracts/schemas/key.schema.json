@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "algorithm": {
+      "const": "Ed25519",
+      "title": "Algorithm",
+      "type": "string"
+    },
+    "key_id": {
+      "default": "",
+      "title": "Key Id",
+      "type": "string"
+    },
+    "public_key": {
+      "title": "Public Key",
+      "type": "string"
+    }
+  },
+  "required": [
+    "algorithm",
+    "public_key"
+  ],
+  "title": "PublicKey",
+  "type": "object"
+}

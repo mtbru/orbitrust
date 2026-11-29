@@ -1,0 +1,10 @@
+{
+  "note": "One split by UNOSAT area for every method. Train on train, choose epochs, thresholds and variants on validation, score test once at the end.",
+  "train": ["UKR1", "UKR3", "UKR4", "UKR5", "UKR7", "UKR10", "UKR11", "UKR12", "UKR14", "UKR16", "UKR18"],
+  "validation": ["UKR2"],
+  "test": ["UKR6", "UKR8", "UKR9", "UKR13", "UKR15"],
+  "excluded": {
+    "UKR17": "Kremenchuk: its UNOSAT image of 29 Jun 2022 shows the Amstor strike, a dated test case"
+  },
+  "dated_case_buffer_km": 2
+}

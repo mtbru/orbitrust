@@ -1,0 +1,354 @@
+{
+ "departure|A": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.483,
+   "insurer": {
+    "threshold": 0.9333,
+    "recall": 0.816,
+    "false_alarm_rate": 0.105,
+    "precision": 0.284,
+    "found": 31,
+    "alarms": 78
+   },
+   "claimant": {
+    "threshold": 0.8033,
+    "recall": 0.921,
+    "false_alarm_rate": 0.483,
+    "precision": 0.089,
+    "found": 35,
+    "alarms": 359
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.586,
+   "insurer": {
+    "threshold": 0.9333,
+    "recall": 0.857,
+    "false_alarm_rate": 0.116,
+    "precision": 0.343,
+    "found": 12,
+    "alarms": 23
+   },
+   "claimant": {
+    "threshold": 0.8033,
+    "recall": 0.929,
+    "false_alarm_rate": 0.452,
+    "precision": 0.126,
+    "found": 13,
+    "alarms": 90
+   }
+  }
+ },
+ "departure|C": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.516,
+   "insurer": {
+    "threshold": 0.9597,
+    "recall": 0.658,
+    "false_alarm_rate": 0.047,
+    "precision": 0.417,
+    "found": 25,
+    "alarms": 35
+   },
+   "claimant": {
+    "threshold": 0.8344,
+    "recall": 0.868,
+    "false_alarm_rate": 0.388,
+    "precision": 0.102,
+    "found": 33,
+    "alarms": 289
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.617,
+   "insurer": {
+    "threshold": 0.9597,
+    "recall": 0.643,
+    "false_alarm_rate": 0.07,
+    "precision": 0.391,
+    "found": 9,
+    "alarms": 14
+   },
+   "claimant": {
+    "threshold": 0.8344,
+    "recall": 0.929,
+    "false_alarm_rate": 0.382,
+    "precision": 0.146,
+    "found": 13,
+    "alarms": 76
+   }
+  }
+ },
+ "cnn_c12|A": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.595,
+   "insurer": {
+    "threshold": 0.9767,
+    "recall": 0.711,
+    "false_alarm_rate": 0.036,
+    "precision": 0.5,
+    "found": 27,
+    "alarms": 27
+   },
+   "claimant": {
+    "threshold": 0.7967,
+    "recall": 1.0,
+    "false_alarm_rate": 0.478,
+    "precision": 0.096,
+    "found": 38,
+    "alarms": 356
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.688,
+   "insurer": {
+    "threshold": 0.9767,
+    "recall": 0.714,
+    "false_alarm_rate": 0.03,
+    "precision": 0.625,
+    "found": 10,
+    "alarms": 6
+   },
+   "claimant": {
+    "threshold": 0.7967,
+    "recall": 1.0,
+    "false_alarm_rate": 0.477,
+    "precision": 0.128,
+    "found": 14,
+    "alarms": 95
+   }
+  }
+ },
+ "cnn_c12|C": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.57,
+   "insurer": {
+    "threshold": 0.9973,
+    "recall": 0.421,
+    "false_alarm_rate": 0.013,
+    "precision": 0.615,
+    "found": 16,
+    "alarms": 10
+   },
+   "claimant": {
+    "threshold": 0.8928,
+    "recall": 0.921,
+    "false_alarm_rate": 0.337,
+    "precision": 0.122,
+    "found": 35,
+    "alarms": 251
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.597,
+   "insurer": {
+    "threshold": 0.9973,
+    "recall": 0.429,
+    "false_alarm_rate": 0.01,
+    "precision": 0.75,
+    "found": 6,
+    "alarms": 2
+   },
+   "claimant": {
+    "threshold": 0.8928,
+    "recall": 0.929,
+    "false_alarm_rate": 0.327,
+    "precision": 0.167,
+    "found": 13,
+    "alarms": 65
+   }
+  }
+ },
+ "cnn_s1_size|A": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.628,
+   "insurer": {
+    "threshold": 0.9633,
+    "recall": 0.789,
+    "false_alarm_rate": 0.069,
+    "precision": 0.37,
+    "found": 30,
+    "alarms": 51
+   },
+   "claimant": {
+    "threshold": 0.7667,
+    "recall": 1.0,
+    "false_alarm_rate": 0.575,
+    "precision": 0.082,
+    "found": 38,
+    "alarms": 428
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.625,
+   "insurer": {
+    "threshold": 0.9633,
+    "recall": 0.714,
+    "false_alarm_rate": 0.075,
+    "precision": 0.4,
+    "found": 10,
+    "alarms": 15
+   },
+   "claimant": {
+    "threshold": 0.7667,
+    "recall": 1.0,
+    "false_alarm_rate": 0.558,
+    "precision": 0.112,
+    "found": 14,
+    "alarms": 111
+   }
+  }
+ },
+ "cnn_s1_size|C": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.628,
+   "insurer": {
+    "threshold": 0.9841,
+    "recall": 0.737,
+    "false_alarm_rate": 0.035,
+    "precision": 0.519,
+    "found": 28,
+    "alarms": 26
+   },
+   "claimant": {
+    "threshold": 0.9049,
+    "recall": 0.974,
+    "false_alarm_rate": 0.285,
+    "precision": 0.149,
+    "found": 37,
+    "alarms": 212
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.626,
+   "insurer": {
+    "threshold": 0.9841,
+    "recall": 0.571,
+    "false_alarm_rate": 0.04,
+    "precision": 0.5,
+    "found": 8,
+    "alarms": 8
+   },
+   "claimant": {
+    "threshold": 0.9049,
+    "recall": 1.0,
+    "false_alarm_rate": 0.281,
+    "precision": 0.2,
+    "found": 14,
+    "alarms": 56
+   }
+  }
+ },
+ "departure_cnn|A": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.66,
+   "insurer": {
+    "threshold": 0.9333,
+    "recall": 0.842,
+    "false_alarm_rate": 0.129,
+    "precision": 0.25,
+    "found": 32,
+    "alarms": 96
+   },
+   "claimant": {
+    "threshold": 0.8333,
+    "recall": 0.921,
+    "false_alarm_rate": 0.405,
+    "precision": 0.104,
+    "found": 35,
+    "alarms": 301
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.685,
+   "insurer": {
+    "threshold": 0.9333,
+    "recall": 0.857,
+    "false_alarm_rate": 0.111,
+    "precision": 0.353,
+    "found": 12,
+    "alarms": 22
+   },
+   "claimant": {
+    "threshold": 0.8333,
+    "recall": 0.929,
+    "false_alarm_rate": 0.357,
+    "precision": 0.155,
+    "found": 13,
+    "alarms": 71
+   }
+  }
+ },
+ "departure_cnn|C": {
+  "1000": {
+   "damaged": 38,
+   "undamaged": 744,
+   "average_precision": 0.614,
+   "insurer": {
+    "threshold": 0.9459,
+    "recall": 0.842,
+    "false_alarm_rate": 0.121,
+    "precision": 0.262,
+    "found": 32,
+    "alarms": 90
+   },
+   "claimant": {
+    "threshold": 0.8597,
+    "recall": 0.868,
+    "false_alarm_rate": 0.362,
+    "precision": 0.109,
+    "found": 33,
+    "alarms": 269
+   }
+  },
+  "2000": {
+   "damaged": 14,
+   "undamaged": 199,
+   "average_precision": 0.719,
+   "insurer": {
+    "threshold": 0.9459,
+    "recall": 0.857,
+    "false_alarm_rate": 0.106,
+    "precision": 0.364,
+    "found": 12,
+    "alarms": 21
+   },
+   "claimant": {
+    "threshold": 0.8597,
+    "recall": 0.857,
+    "false_alarm_rate": 0.317,
+    "precision": 0.16,
+    "found": 12,
+    "alarms": 63
+   }
+  }
+ }
+}

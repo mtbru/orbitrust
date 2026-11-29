@@ -1,0 +1,157 @@
+{
+ "default": "departure",
+ "scorers": [
+  {
+   "name": "departure",
+   "label": "Departure (classical)",
+   "kind": "classical",
+   "description": "How far each pass departs from the building's own normal (median and MAD of the earlier passes of its track, the larger of VV and VH, top quarter of cells), ranked among 300 look-alike patches; the recommended method.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "bright",
+   "label": "Brightest pixel loss",
+   "kind": "classical",
+   "description": "The brightest pixel per cell: strong corner reflections.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "pixel",
+   "label": "Departure per pixel",
+   "kind": "classical",
+   "description": "Departures per 10 m pixel, no averaging into cells first.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_rss",
+   "label": "Departure, VV and VH as RMS",
+   "kind": "classical",
+   "description": "VV and VH combined as root mean square instead of the larger.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_vv",
+   "label": "Departure, VV only",
+   "kind": "classical",
+   "description": "VV only.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_all",
+   "label": "Departure, all cells",
+   "kind": "classical",
+   "description": "All cells of the mask instead of the top quarter.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_drop",
+   "label": "Departure, drops only",
+   "kind": "classical",
+   "description": "Only a drop in backscatter counts.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_meanmad",
+   "label": "Departure, mean and MAD",
+   "kind": "classical",
+   "description": "Mean as the centre, MAD as the spread.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_meanstd",
+   "label": "Departure, mean and std",
+   "kind": "classical",
+   "description": "Mean and standard deviation instead of median and MAD.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_medstd",
+   "label": "Departure, median and std",
+   "kind": "classical",
+   "description": "Median as the centre, standard deviation as the spread.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_pooled",
+   "label": "Departure, pooled spread",
+   "kind": "classical",
+   "description": "The spread pooled as the median over 3 by 3 cells.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_smooth",
+   "label": "Departure, smoothed 90 m",
+   "kind": "classical",
+   "description": "Departures averaged over 3 by 3 cells (90 m) before scoring.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_half",
+   "label": "Departure, top half",
+   "kind": "classical",
+   "description": "The top half of the mask's cells instead of the top quarter.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "logratio",
+   "label": "Log ratio (dB change)",
+   "kind": "classical",
+   "description": "The change in dB, not divided by the spread.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "cnn_s1_size",
+   "label": "CNN with change size",
+   "kind": "learned",
+   "description": "Classes 1 and 2, with the size of the change and synthetic steps.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "cnn_c14",
+   "label": "CNN, all damage classes",
+   "kind": "learned",
+   "description": "Trained with UNOSAT classes 1 to 4 (destroyed to possible).",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "cnn_c12",
+   "label": "CNN, destroyed and severe",
+   "kind": "learned",
+   "description": "Trained with UNOSAT classes 1 and 2 (destroyed, severe).",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "departure_cnn",
+   "label": "Departure + CNN (rank average)",
+   "kind": "learned",
+   "description": "The mean of the departure rank and the cnn_c12 rank per pass.",
+   "available": true,
+   "reason": null
+  },
+  {
+   "name": "vision",
+   "label": "Vision CNN (Siamese)",
+   "kind": "learned",
+   "description": "",
+   "available": true,
+   "reason": null
+  }
+ ]
+}

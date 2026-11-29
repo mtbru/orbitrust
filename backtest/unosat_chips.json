@@ -1,0 +1,240 @@
+[
+ {
+  "name": "kyiv-west-1",
+  "aoi": "UKR2",
+  "role": "dev",
+  "image": "2022-03-31",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   30.24925,
+   50.53155
+  ],
+  "damaged_new": 15,
+  "undamaged_new": 22
+ },
+ {
+  "name": "kyiv-west-2",
+  "aoi": "UKR2",
+  "role": "dev",
+  "image": "2022-03-31",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   30.22019,
+   50.58647
+  ],
+  "damaged_new": 10,
+  "undamaged_new": 6
+ },
+ {
+  "name": "kyiv-west-3",
+  "aoi": "UKR2",
+  "role": "dev",
+  "image": "2022-03-31",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   30.27071,
+   50.55614
+  ],
+  "damaged_new": 10,
+  "undamaged_new": 32
+ },
+ {
+  "name": "kyiv-west-4",
+  "aoi": "UKR2",
+  "role": "dev",
+  "image": "2022-03-31",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   30.22721,
+   50.52234
+  ],
+  "damaged_new": 6,
+  "undamaged_new": 19
+ },
+ {
+  "name": "kyiv-west-5",
+  "aoi": "UKR2",
+  "role": "dev",
+  "image": "2022-03-31",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   30.25223,
+   50.58448
+  ],
+  "damaged_new": 4,
+  "undamaged_new": 7
+ },
+ {
+  "name": "kyiv-west-6",
+  "aoi": "UKR2",
+  "role": "dev",
+  "image": "2022-03-31",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   30.19599,
+   50.52012
+  ],
+  "damaged_new": 2,
+  "undamaged_new": 19
+ },
+ {
+  "name": "chernihiv-1",
+  "aoi": "UKR6",
+  "role": "test",
+  "image": "2022-04-28",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   31.25607,
+   51.48162
+  ],
+  "damaged_new": 8,
+  "undamaged_new": 132
+ },
+ {
+  "name": "chernihiv-2",
+  "aoi": "UKR6",
+  "role": "test",
+  "image": "2022-04-28",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   31.28509,
+   51.50173
+  ],
+  "damaged_new": 5,
+  "undamaged_new": 170
+ },
+ {
+  "name": "chernihiv-3",
+  "aoi": "UKR6",
+  "role": "test",
+  "image": "2022-04-28",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   31.3264,
+   51.50142
+  ],
+  "damaged_new": 3,
+  "undamaged_new": 100
+ },
+ {
+  "name": "chernihiv-4",
+  "aoi": "UKR6",
+  "role": "test",
+  "image": "2022-04-28",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   31.25362,
+   51.52378
+  ],
+  "damaged_new": 3,
+  "undamaged_new": 141
+ },
+ {
+  "name": "chernihiv-5",
+  "aoi": "UKR6",
+  "role": "test",
+  "image": "2022-04-28",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   31.26127,
+   51.46732
+  ],
+  "damaged_new": 2,
+  "undamaged_new": 42
+ },
+ {
+  "name": "chernihiv-6",
+  "aoi": "UKR6",
+  "role": "test",
+  "image": "2022-04-28",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   31.25339,
+   51.53961
+  ],
+  "damaged_new": 2,
+  "undamaged_new": 39
+ },
+ {
+  "name": "borodyanka-1",
+  "aoi": "UKR8",
+  "role": "test",
+  "image": "2022-05-02",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   29.93973,
+   50.6459
+  ],
+  "damaged_new": 2,
+  "undamaged_new": 14
+ },
+ {
+  "name": "makariv-1",
+  "aoi": "UKR9",
+  "role": "test",
+  "image": "2022-03-16",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   29.8253,
+   50.44848
+  ],
+  "damaged_new": 2,
+  "undamaged_new": 22
+ },
+ {
+  "name": "trostianets-1",
+  "aoi": "UKR13",
+  "role": "test",
+  "image": "2022-03-25",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   34.94508,
+   50.48683
+  ],
+  "damaged_new": 4,
+  "undamaged_new": 25
+ },
+ {
+  "name": "trostianets-2",
+  "aoi": "UKR13",
+  "role": "test",
+  "image": "2022-03-25",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   34.96622,
+   50.48175
+  ],
+  "damaged_new": 2,
+  "undamaged_new": 17
+ },
+ {
+  "name": "okhtyrka-1",
+  "aoi": "UKR15",
+  "role": "test",
+  "image": "2022-03-25",
+  "claimed": "2022-03-25",
+  "start": "2022-02-24",
+  "centre": [
+   34.88015,
+   50.30655
+  ],
+  "damaged_new": 5,
+  "undamaged_new": 69
+ }
+]

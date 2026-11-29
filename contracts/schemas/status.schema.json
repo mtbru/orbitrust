@@ -1,0 +1,97 @@
+{
+  "$defs": {
+    "Quota": {
+      "description": "Copernicus Data Space use this month, as far as we counted it.",
+      "properties": {
+        "month": {
+          "title": "Month",
+          "type": "string"
+        },
+        "requests_used": {
+          "title": "Requests Used",
+          "type": "integer"
+        },
+        "requests_limit": {
+          "title": "Requests Limit",
+          "type": "integer"
+        },
+        "processing_units_used": {
+          "title": "Processing Units Used",
+          "type": "number"
+        },
+        "processing_units_limit": {
+          "title": "Processing Units Limit",
+          "type": "number"
+        }
+      },
+      "required": [
+        "month",
+        "requests_used",
+        "requests_limit",
+        "processing_units_used",
+        "processing_units_limit"
+      ],
+      "title": "Quota",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "mock": {
+      "title": "Mock",
+      "type": "boolean"
+    },
+    "scorers": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Scorers",
+      "type": "array"
+    },
+    "cached_passes": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Cached Passes"
+    },
+    "results": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Results"
+    },
+    "quota": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Quota"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "version",
+    "mock",
+    "scorers"
+  ],
+  "title": "Status",
+  "type": "object"
+}

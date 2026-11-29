@@ -1,0 +1,118 @@
+{
+  "note": "Buildings the demo offers to check. Dated cases of backtest/cases.json (sources there) with their departure back-test verdict (backtest/out/summary.json), and one control: the Epicentr store that was not hit (backtest/out/wrong-outline-gagarina352.md). building_id is the id in the demo buildings file (scripts/demo_buildings.py) or an OpenStreetMap way. An example with a footprint carries its outline (no live lookup); scripts/demo_buildings.py adds it to the demo buildings file.",
+  "examples": [
+    {
+      "key": "kharkiv_epicentr",
+      "label": "Epicentr K, Heroiv Pratsi St, Kharkiv",
+      "line": "Hit by guided bombs on 25 May 2024 about 16:00 local time and burned out.",
+      "lat": 50.02811,
+      "lon": 36.33462,
+      "building_id": "case/kharkiv_epicentr",
+      "claimed_date": "2024-05-25",
+      "expected": "supported",
+      "source": "backtest/cases.json kharkiv_epicentr (pravda.com.ua, Wikipedia); back-test departure: supported"
+    },
+    {
+      "key": "kremenchuk_amstor",
+      "label": "Amstor shopping centre, Kremenchuk",
+      "line": "Missile strike on 27 June 2022 about 15:50 local time; the mall burned.",
+      "lat": 49.07011,
+      "lon": 33.424868,
+      "building_id": "way/177581749",
+      "claimed_date": "2022-06-27",
+      "expected": "supported",
+      "source": "backtest/cases.json kremenchuk_amstor; back-test departure: supported"
+    },
+    {
+      "key": "mukachevo_flex",
+      "label": "Flex electronics plant, Mukachevo (main building)",
+      "line": "Missile strike on 21 August 2025 about 04:30 local time; about 7,000 m2 burned.",
+      "lat": 48.412837,
+      "lon": 22.703046,
+      "building_id": "way/360845339",
+      "claimed_date": "2025-08-21",
+      "expected": "supported",
+      "source": "backtest/cases.json mukachevo_flex; back-test departure: supported"
+    },
+    {
+      "key": "fontanka_riviera",
+      "label": "Riviera shopping centre, Fontanka near Odesa",
+      "line": "Missile strike on 9 May 2022 at 22:35 local time; reported as facade and part of the roof.",
+      "lat": 46.563949,
+      "lon": 30.835704,
+      "building_id": "way/186895652",
+      "claimed_date": "2022-05-09",
+      "expected": "supported",
+      "source": "backtest/cases.json fontanka_riviera; back-test departure: supported"
+    },
+    {
+      "key": "kyiv_retroville",
+      "label": "Retroville shopping centre, Kyiv",
+      "line": "Missile strike on 20 March 2022 about 22:45 local time; one part of the complex destroyed.",
+      "lat": 50.503604,
+      "lon": 30.416619,
+      "building_id": "way/435080613",
+      "claimed_date": "2022-03-20",
+      "expected": "inconclusive",
+      "source": "backtest/cases.json kyiv_retroville; back-test departure: inconclusive (change before the date)"
+    },
+    {
+      "key": "mariupol_theatre",
+      "label": "Drama Theatre, Mariupol",
+      "line": "Air strike on 16 March 2022 during the siege; the building largely destroyed.",
+      "lat": 47.096041,
+      "lon": 37.548622,
+      "building_id": "way/1041142766",
+      "claimed_date": "2022-03-16",
+      "expected": "not_detectable",
+      "source": "backtest/cases.json mariupol_theatre; back-test departure: not detectable (area-wide change in the besieged city)"
+    },
+    {
+      "key": "kharkiv_gagarina352",
+      "label": "Epicentr K, Gagarina Ave 352, Kharkiv (not hit)",
+      "line": "Control: the other Epicentr store, not hit on 25 May 2024; its roof is unchanged on Sentinel-2.",
+      "lat": 49.909302,
+      "lon": 36.27489,
+      "building_id": "way/128161999",
+      "claimed_date": "2024-05-25",
+      "expected": "not_detectable",
+      "source": "backtest/cases.json note on kharkiv_epicentr; backtest/out/wrong-outline-gagarina352.md: departure not detectable",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.2753564,
+              49.9102744
+            ],
+            [
+              36.2760315,
+              49.9088233
+            ],
+            [
+              36.2757418,
+              49.908768
+            ],
+            [
+              36.2758384,
+              49.9085538
+            ],
+            [
+              36.274508,
+              49.9082912
+            ],
+            [
+              36.2736712,
+              49.9099564
+            ],
+            [
+              36.2753564,
+              49.9102744
+            ]
+          ]
+        ]
+      },
+      "outline_source": "OpenStreetMap way/128161999 (ODbL), retrieved 2026-11-26 via Overpass"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "flex_mukachevo",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_type": "way", "osm_id": 967236660, "name": "Flex", "name_en": "", "operator": "", "landuse": "industrial", "building": "", "industrial": "factory", "area_m2": 171700 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 22.7030325, 48.415458 ], [ 22.7041201, 48.4154607 ], [ 22.7045278, 48.4154456 ], [ 22.7048671, 48.4154233 ], [ 22.705543, 48.4153325 ], [ 22.7061734, 48.4151296 ], [ 22.7063584, 48.415053 ], [ 22.7011013, 48.407668 ], [ 22.7009752, 48.4075504 ], [ 22.7002215, 48.4076252 ], [ 22.7002103, 48.4076168 ], [ 22.6994544, 48.4070519 ], [ 22.6991299, 48.4071213 ], [ 22.7030325, 48.415458 ] ] ] } }
+]
+}

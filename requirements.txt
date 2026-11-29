@@ -1,0 +1,28 @@
+# backend and engine (Python 3.12)
+numpy>=2.2
+scipy>=1.14
+pandas>=2.2
+rasterio>=1.4
+geopandas>=1.0
+shapely>=2.0
+pyproj>=3.7
+pystac-client>=0.8
+httpx>=0.28
+matplotlib>=3.9
+pillow>=11.0
+fastapi>=0.115
+uvicorn>=0.32
+pydantic>=2.9
+jinja2>=3.1
+cryptography>=43
+qrcode>=8.0
+# certificate as PDF (pure Python: vector text, SVG logo, embedded fonts)
+fpdf2>=2.8
+# the certificate's first page as a picture (PDFium wheels, BSD/Apache)
+pypdfium2>=4.30
+# data part (orbitrust.data): GeoTIFF read/write, HTTP, .env loading
+tifffile>=2025.1
+requests>=2.32
+python-dotenv>=1.0
+# time zone table (zone1970.tab) where the system has none, as on Windows
+tzdata>=2024.1

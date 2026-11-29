@@ -1,0 +1,2 @@
+# fixtures compared byte for byte keep their line endings on every system
+tests/fixtures/** -text

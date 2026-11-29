@@ -1,0 +1,72 @@
+{
+  "$defs": {
+    "VerifyCheck": {
+      "description": "One step of the check; ok is None when the step did not run.",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "ok": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ok"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "VerifyCheck",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "ok": {
+      "title": "Ok",
+      "type": "boolean"
+    },
+    "checked_utc": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Checked Utc"
+    },
+    "checks": {
+      "items": {
+        "$ref": "#/$defs/VerifyCheck"
+      },
+      "title": "Checks",
+      "type": "array"
+    }
+  },
+  "required": [
+    "record_id",
+    "ok",
+    "checks"
+  ],
+  "title": "VerifyReport",
+  "type": "object"
+}

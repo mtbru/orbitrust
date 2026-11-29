@@ -1,0 +1,9 @@
+cnn_ord: 4-class CORAL (cumulative-link) ordinal head on
+orbitrust.learned.Net backbone. CORAL: shared weight + K-1 biases, loss
+BCEWithLogitsLoss on cumulative targets.
+Trained on the same windows as cnn_ord_sm but with 4 classes
+(no 'undamaged') and before adding the 'before' negatives.
+Validation collapsed: the model emits ~0 probability for the middle
+classes (moderate/severe) and splits between possible and destroyed.
+Kept for reference; use cnn_ord_sm.pt instead.
+See docs/damage-levels.md and ml/learned/train_ordinal.py --head coral.

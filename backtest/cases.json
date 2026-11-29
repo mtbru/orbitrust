@@ -1,0 +1,282 @@
+{
+  "note": "Dated civilian sites for the back-test, copied by hand from the team's research of 26 Nov 2026 (report C). Times are local estimates converted to UTC; 'status' says what is still missing. Never present a company as a claimant.",
+  "cases": [
+    {
+      "key": "kharkiv_epicentr",
+      "name": "Epicentr K hypermarket, Heroiv Pratsi St (now Neskorenykh St), Kharkiv",
+      "event_date": "2024-05-25",
+      "event_utc_estimate": "2024-05-25T13:00:00Z",
+      "osm": null,
+      "centroid": [
+        36.334622,
+        50.028113
+      ],
+      "area_m2": 11200,
+      "damage": "total loss: hit by guided bombs about 16:00 local time, burned out",
+      "status": "ready; outline drawn from the white roof on Sentinel-2 L2A of 25 May 2024 08:35 UTC, because OpenStreetMap no longer has the building; roof brightness inside fell from 203 to 74 by 19 Jun 2024",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2024/05/25/7457616",
+        "https://en.wikipedia.org/wiki/25_May_2024_Kharkiv_missile_strikes"
+      ],
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.334125,
+              50.028638
+            ],
+            [
+              36.333995,
+              50.028455
+            ],
+            [
+              36.333437,
+              50.028442
+            ],
+            [
+              36.333452,
+              50.028173
+            ],
+            [
+              36.333597,
+              50.028086
+            ],
+            [
+              36.333806,
+              50.028091
+            ],
+            [
+              36.333881,
+              50.028003
+            ],
+            [
+              36.33409,
+              50.028007
+            ],
+            [
+              36.334164,
+              50.027919
+            ],
+            [
+              36.334374,
+              50.027924
+            ],
+            [
+              36.334737,
+              50.027663
+            ],
+            [
+              36.33544,
+              50.027589
+            ],
+            [
+              36.335427,
+              50.027813
+            ],
+            [
+              36.335699,
+              50.027954
+            ],
+            [
+              36.335689,
+              50.028134
+            ],
+            [
+              36.335255,
+              50.028394
+            ],
+            [
+              36.335046,
+              50.028389
+            ],
+            [
+              36.334683,
+              50.028651
+            ],
+            [
+              36.334125,
+              50.028638
+            ]
+          ]
+        ]
+      },
+      "outline_note": "The first outline (way/128161999, Gagarina 352) was another Epicentr store: Sentinel-2 shows its roof unchanged after 25 May 2024, although OSM tags it as ruins."
+    },
+    {
+      "key": "mukachevo_flex",
+      "name": "Flex electronics plant, Mukachevo (main building)",
+      "event_date": "2025-08-21",
+      "event_utc_estimate": "2025-08-21T01:30:00Z",
+      "osm": "way/360845339",
+      "centroid": [
+        22.703046,
+        48.412837
+      ],
+      "area_m2": 46727,
+      "damage": "partial: about 7,000 m2 burnt; which part is not known",
+      "status": "ready; burnt section to locate on Sentinel-2 of 28 Aug 2025",
+      "sources": [
+        "https://kyivindependent.com/russian-attack-hits-us-electronics-plant-in-western-ukraine",
+        "https://unn.ua/en/news/russian-attack-on-mukachevo-19-injured-large-scale-fire-localized"
+      ]
+    },
+    {
+      "key": "mariupol_theatre",
+      "name": "Drama Theatre, Mariupol",
+      "event_date": "2022-03-16",
+      "event_utc_estimate": "2022-03-16T08:00:00Z",
+      "osm": "way/1041142766",
+      "centroid": [
+        37.548622,
+        47.096041
+      ],
+      "area_m2": 2766,
+      "damage": "air strike, building largely destroyed; city under siege at the time",
+      "status": "ready; tests the area-wide rule",
+      "sources": [
+        "https://www.amnesty.org/en/latest/news/2022/06/ukraine-deadly-mariupol-theatre-strike-a-clear-war-crime-by-russian-forces-new-investigation/"
+      ]
+    },
+    {
+      "key": "kremenchuk_amstor",
+      "name": "Amstor shopping centre, Kremenchuk",
+      "event_date": "2022-06-27",
+      "event_utc_estimate": "2022-06-27T12:50:00Z",
+      "osm": "way/177581749",
+      "centroid": [
+        33.424868,
+        49.07011
+      ],
+      "area_m2": 11797,
+      "damage": "missile strike, mall burned",
+      "status": "ready; date confirmed by two sources (strike about 15:50 to 16:00 local time, UTC+3)",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2022/06/27/7354972",
+        "https://amp.meduza.io/en/feature/2022/06/29/the-kremenchuk-missile-strike-what-the-evidence-shows"
+      ]
+    },
+    {
+      "key": "dnipro_atb_rc7",
+      "name": "ATB distribution centre near Dnipro (candidate site RC7, Slobozhanske)",
+      "event_date": "2026-06-03",
+      "event_utc_estimate": "2026-06-03T13:00:00Z",
+      "osm": "way/446718711",
+      "centroid": [
+        35.09651,
+        48.550722
+      ],
+      "area_m2": 32329,
+      "damage": "drone strike, complex of about 37,500 m2 put out of action",
+      "status": "site not confirmed: check on Sentinel-2 of 22 May and 12 Jun 2026 before use; area is the largest building inside the site",
+      "sources": [
+        "https://forbes.ua/news/atb-vtratila-odin-iz-naybilshikh-logistichnikh-tsentriv-cherez-ataku-rosii-na-dnipro-zabezpechuvav-ponad-300-magaziniv-foto-04062026-39378",
+        "https://interfax.com.ua/news/general/1173787.html"
+      ]
+    },
+    {
+      "key": "dnipro_peremohy118",
+      "name": "Apartment block, Naberezhna Peremohy 118, Dnipro",
+      "event_date": "2023-01-14",
+      "event_utc_estimate": "2023-01-14T13:30:00Z",
+      "osm": "relation/21234833",
+      "centroid": [
+        35.0668122,
+        48.4186632
+      ],
+      "area_m2": null,
+      "damage": "one section of a nine-storey block collapsed",
+      "status": "no usable outline in OpenStreetMap: draw one, or keep as an example of 'too small or unknown'",
+      "sources": []
+    },
+    {
+      "key": "ternopil_stusa8",
+      "name": "Apartment block, vul. Stusa 8, Ternopil",
+      "event_date": "2025-11-19",
+      "event_utc_estimate": "2025-11-19T04:00:00Z",
+      "osm": "way/232875996",
+      "centroid": [
+        25.647561,
+        49.55814
+      ],
+      "area_m2": 319,
+      "damage": "floors 3 to 9 destroyed",
+      "status": "OSM outline is 319 m2, probably one section only; strike time not verified (a pass at 04:27 UTC that morning)",
+      "sources": [
+        "https://www.kmu.gov.ua/en/news/ihor-klymenko-povidomyv-pro-naslidky-masovanoho-udaru-po-lvivshchyni-ivano-frankivshchyni-ta-ternopilshchyni"
+      ]
+    },
+    {
+      "key": "kyiv_retroville",
+      "name": "Retroville shopping centre, Kyiv",
+      "event_date": "2022-03-20",
+      "event_utc_estimate": "2022-03-20T20:45:00Z",
+      "osm": "way/435080613",
+      "centroid": [
+        30.416619,
+        50.503604
+      ],
+      "area_m2": 82051,
+      "damage": "missile strike about 22:45 local time; one part of the mall and the business centre destroyed",
+      "status": "ready as a partial-damage case: the OSM outline is the whole complex, only a part was destroyed; the Sentinel-2 picture of 23 Mar 2022 is hazy",
+      "sources": [
+        "https://kyivindependent.com/national/at-least-8-killed-by-russian-missile-attack-on-kyiv-shopping-mall-photos",
+        "https://en.interfax.com.ua/news/general/816511.html"
+      ]
+    },
+    {
+      "key": "fontanka_riviera",
+      "name": "Riviera shopping centre, Fontanka near Odesa",
+      "event_date": "2022-05-09",
+      "event_utc_estimate": "2022-05-09T19:35:00Z",
+      "osm": "way/186895652",
+      "centroid": [
+        30.835704,
+        46.563949
+      ],
+      "area_m2": 56884,
+      "damage": "missile strike at 22:35 local time; reported that only the facade and entrance survived",
+      "status": "site unclear: the roof of this OSM outline looks the same on Sentinel-2 of 27 Apr and 12 May 2022 (mean brightness 152 and 151), so the burnt part may be another building of the complex",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2022/05/10/7345282",
+        "https://www.ukrinform.net/rubric-ato/3479833-russias-may-9-missile-attack-on-odesa-region-five-recreation-centers-warehouses-shopping-mall-damaged.html"
+      ]
+    },
+    {
+      "key": "korotych_nova_poshta",
+      "name": "Nova Poshta terminal, Korotych near Kharkiv",
+      "event_date": "2023-10-21",
+      "event_utc_estimate": "2023-10-21T19:20:00Z",
+      "osm": "way/792464243",
+      "centroid": [
+        36.008977,
+        49.966414
+      ],
+      "area_m2": 7229,
+      "damage": "missile strike about 22:20 local time; terminal nearly destroyed",
+      "status": "site not confirmed: OSM marks a Nova Poshta logistics centre with two halls here; on Sentinel-2 of 28 Sep and 7 Nov 2023 both roofs darken by about 25, but so does the whole scene, so which hall burned is open",
+      "sources": [
+        "https://newsukraine.rbc.ua/news/night-attack-on-ukraine-nova-poshta-terminal-1697952435.html",
+        "https://kyivindependent.com/ukraine-war-latest-russian-strike-on-post-office-in-kharkiv-oblast-kills-6-injures-17"
+      ]
+    },
+    {
+      "key": "kharkiv_factor_druk",
+      "name": "Factor-Druk printing house, Kharkiv",
+      "event_date": "2024-05-23",
+      "event_utc_estimate": "2024-05-23T07:00:00Z",
+      "osm": null,
+      "centroid": [
+        36.24316,
+        49.95713
+      ],
+      "area_m2": null,
+      "damage": "missile strike on the morning of 23 May 2024; over 1,000 m2 of the binding shop burned",
+      "status": "site not confirmed: OSM has the company area (way/1446531868) but not which hall burned; Sentinel-2 of 30 Apr and 25 May 2024 shows no clear roof change at 10 m; strike time not verified, 07:00 UTC is a placeholder",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2024/05/23/7457243/",
+        "https://president.gov.ua/en/news/prezident-oglyanuv-zrujnovanu-rosijskim-udarom-tipografiyu-v-91101"
+      ]
+    }
+  ]
+}

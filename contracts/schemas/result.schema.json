@@ -1,0 +1,1181 @@
+{
+  "$defs": {
+    "Bracket": {
+      "properties": {
+        "from_utc": {
+          "format": "date-time",
+          "title": "From Utc",
+          "type": "string"
+        },
+        "to_utc": {
+          "format": "date-time",
+          "title": "To Utc",
+          "type": "string"
+        },
+        "hours": {
+          "title": "Hours",
+          "type": "number"
+        },
+        "rel_orbit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rel Orbit"
+        }
+      },
+      "required": [
+        "from_utc",
+        "to_utc",
+        "hours"
+      ],
+      "title": "Bracket",
+      "type": "object"
+    },
+    "Brackets": {
+      "properties": {
+        "all_track": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bracket"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "same_track": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bracket"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "tracks_disagree": {
+          "default": false,
+          "title": "Tracks Disagree",
+          "type": "boolean"
+        }
+      },
+      "title": "Brackets",
+      "type": "object"
+    },
+    "Building": {
+      "description": "The analysed building; footprint is GeoJSON in EPSG:4326.",
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "area_m2": {
+          "title": "Area M2",
+          "type": "number"
+        },
+        "cells": {
+          "title": "Cells",
+          "type": "integer"
+        },
+        "footprint": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Footprint"
+        },
+        "centroid": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Pin"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "tags": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "default": {},
+          "title": "Tags",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "area_m2",
+        "cells"
+      ],
+      "title": "Building",
+      "type": "object"
+    },
+    "BuildingGroup": {
+      "description": "Claims that share one building and so one computation.",
+      "properties": {
+        "building_id": {
+          "title": "Building Id",
+          "type": "string"
+        },
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "building_id",
+        "claim_ids"
+      ],
+      "title": "BuildingGroup",
+      "type": "object"
+    },
+    "Chip": {
+      "description": "The 3 km square around the building that every pass covers.",
+      "properties": {
+        "centre": {
+          "$ref": "#/$defs/Pin"
+        },
+        "bounds": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "title": "Bounds",
+          "type": "array"
+        },
+        "epsg": {
+          "title": "Epsg",
+          "type": "integer"
+        },
+        "size_px": {
+          "title": "Size Px",
+          "type": "integer"
+        },
+        "pixel_m": {
+          "title": "Pixel M",
+          "type": "number"
+        }
+      },
+      "required": [
+        "centre",
+        "bounds",
+        "epsg",
+        "size_px",
+        "pixel_m"
+      ],
+      "title": "Chip",
+      "type": "object"
+    },
+    "ClaimedWindow": {
+      "description": "The claimed day in the building's time zone (method parameter\nclaim_timezone) plus the tolerance, in UTC.",
+      "properties": {
+        "claimed_date": {
+          "format": "date",
+          "title": "Claimed Date",
+          "type": "string"
+        },
+        "from_utc": {
+          "format": "date-time",
+          "title": "From Utc",
+          "type": "string"
+        },
+        "to_utc": {
+          "format": "date-time",
+          "title": "To Utc",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claimed_date",
+        "from_utc",
+        "to_utc"
+      ],
+      "title": "ClaimedWindow",
+      "type": "object"
+    },
+    "Damage": {
+      "description": "How likely the building is damaged, and how much of it changed.\n\nprobability: the chance that UNOSAT would call the building\ndestroyed or severely damaged, given the radar and assuming that\nprior of the claims are real (orbitrust.calibration); low and high\nspan 80 % of the refits of the fit. It is read from level, the\nreview level under model, and never changes the verdict. A low\nvalue says the radar does not show damage, not that there is none.\n\nchanged_share: of the building's radar cells (cell_m), the share\nwhose departure reaches threshold on the pass where the level\npeaks (pass_utc) and again on one of the next passes. It measures\nchanged backscatter, not the degree of destruction.\n\nnote says why a value is missing.",
+      "properties": {
+        "probability": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Probability"
+        },
+        "probability_low": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Probability Low"
+        },
+        "probability_high": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Probability High"
+        },
+        "prior": {
+          "title": "Prior",
+          "type": "number"
+        },
+        "model": {
+          "title": "Model",
+          "type": "string"
+        },
+        "calibration": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Calibration"
+        },
+        "level": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Level"
+        },
+        "changed_share": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Changed Share"
+        },
+        "changed_cells": {
+          "default": 0,
+          "title": "Changed Cells",
+          "type": "integer"
+        },
+        "building_cells": {
+          "default": 0,
+          "title": "Building Cells",
+          "type": "integer"
+        },
+        "threshold": {
+          "title": "Threshold",
+          "type": "number"
+        },
+        "cell_m": {
+          "title": "Cell M",
+          "type": "integer"
+        },
+        "pass_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pass Utc"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "prior",
+        "model",
+        "threshold",
+        "cell_m"
+      ],
+      "title": "Damage",
+      "type": "object"
+    },
+    "Engine": {
+      "properties": {
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "commit": {
+          "title": "Commit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "commit"
+      ],
+      "title": "Engine",
+      "type": "object"
+    },
+    "ImageRef": {
+      "description": "One picture of a result, with what a map and a credit line need.\n\nbounds are west, south, east, north in EPSG:4326, for map overlays.",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "optical_before",
+            "optical_after",
+            "radar_before",
+            "radar_after",
+            "radar_change",
+            "change_maps",
+            "optical_change",
+            "curve"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "sentinel-1-grd",
+            "sentinel-2-l2a",
+            "engine"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "date_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Date Utc"
+        },
+        "product": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Product"
+        },
+        "bounds": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bounds"
+        },
+        "width": {
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "title": "Height",
+          "type": "integer"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "attribution": {
+          "default": "",
+          "title": "Attribution",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "kind",
+        "source",
+        "title",
+        "width",
+        "height",
+        "url"
+      ],
+      "title": "ImageRef",
+      "type": "object"
+    },
+    "MethodRef": {
+      "description": "Which scorer and parameters produced a result.\n\nreference names what each pass was judged against when it is not the\nrank among the patches of the same pass: \"centred_history\" (see\nconfig.REFERENCE). Absent means \"same_pass\".",
+      "properties": {
+        "scorer": {
+          "title": "Scorer",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Parameters",
+          "type": "object"
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "enum": [
+                "same_pass",
+                "centred_history"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference"
+        }
+      },
+      "required": [
+        "scorer",
+        "parameters"
+      ],
+      "title": "MethodRef",
+      "type": "object"
+    },
+    "NeighbourBand": {
+      "description": "Scores of the same-shaped patches around the building.",
+      "properties": {
+        "p50": {
+          "title": "P50",
+          "type": "number"
+        },
+        "p90": {
+          "title": "P90",
+          "type": "number"
+        },
+        "p99": {
+          "title": "P99",
+          "type": "number"
+        }
+      },
+      "required": [
+        "p50",
+        "p90",
+        "p99"
+      ],
+      "title": "NeighbourBand",
+      "type": "object"
+    },
+    "OpticalScene": {
+      "description": "A Sentinel-2 scene over the chip; used_for marks the pictures.",
+      "properties": {
+        "time_utc": {
+          "format": "date-time",
+          "title": "Time Utc",
+          "type": "string"
+        },
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "product": {
+          "title": "Product",
+          "type": "string"
+        },
+        "cloud_cover_tile": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cloud Cover Tile"
+        },
+        "cloud_share_chip": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cloud Share Chip"
+        },
+        "used_for": {
+          "anyOf": [
+            {
+              "enum": [
+                "before",
+                "after"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Used For"
+        }
+      },
+      "required": [
+        "time_utc",
+        "platform",
+        "product"
+      ],
+      "title": "OpticalScene",
+      "type": "object"
+    },
+    "Pass": {
+      "description": "One Sentinel-1 pass and what the engine saw on it.\n\nlevel: the value the state thresholds were applied to, present only\nwhen the reference is not the same-pass rank.",
+      "properties": {
+        "time_utc": {
+          "format": "date-time",
+          "title": "Time Utc",
+          "type": "string"
+        },
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "rel_orbit": {
+          "title": "Rel Orbit",
+          "type": "integer"
+        },
+        "direction": {
+          "enum": [
+            "ascending",
+            "descending"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "period": {
+          "enum": [
+            "normal",
+            "test"
+          ],
+          "title": "Period",
+          "type": "string"
+        },
+        "valid": {
+          "title": "Valid",
+          "type": "boolean"
+        },
+        "thin": {
+          "title": "Thin",
+          "type": "boolean"
+        },
+        "area_wide": {
+          "title": "Area Wide",
+          "type": "boolean"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Score"
+        },
+        "rank": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rank"
+        },
+        "level": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Level"
+        },
+        "own": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Own"
+        },
+        "neighbours": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NeighbourBand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "cells_changed": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cells Changed"
+        },
+        "state": {
+          "enum": [
+            "clean",
+            "unclear",
+            "changed",
+            "invalid",
+            "thin"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "lasting": {
+          "default": false,
+          "title": "Lasting",
+          "type": "boolean"
+        },
+        "product": {
+          "title": "Product",
+          "type": "string"
+        },
+        "quality": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Quality",
+          "type": "array"
+        }
+      },
+      "required": [
+        "time_utc",
+        "platform",
+        "rel_orbit",
+        "direction",
+        "period",
+        "valid",
+        "thin",
+        "area_wide",
+        "state",
+        "product"
+      ],
+      "title": "Pass",
+      "type": "object"
+    },
+    "Patches": {
+      "properties": {
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "count",
+        "seed"
+      ],
+      "title": "Patches",
+      "type": "object"
+    },
+    "Pin": {
+      "description": "A point on the map in EPSG:4326.",
+      "properties": {
+        "lat": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Lon",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lat",
+        "lon"
+      ],
+      "title": "Pin",
+      "type": "object"
+    },
+    "RecordRef": {
+      "description": "The signed record behind a result and where to check it.",
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "issued_utc": {
+          "format": "date-time",
+          "title": "Issued Utc",
+          "type": "string"
+        },
+        "signed": {
+          "title": "Signed",
+          "type": "boolean"
+        },
+        "timestamped": {
+          "title": "Timestamped",
+          "type": "boolean"
+        },
+        "files": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Files",
+          "type": "array"
+        },
+        "verify_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verify Url"
+        },
+        "qr_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Qr Url"
+        }
+      },
+      "required": [
+        "record_id",
+        "issued_utc",
+        "signed",
+        "timestamped"
+      ],
+      "title": "RecordRef",
+      "type": "object"
+    },
+    "Stability": {
+      "description": "The verdict under several patch draws (PATCH_DRAWS).\n\nEach draw has its own seed, but the draws are not disjoint: on the\nsimulated 3 km chip each set of 300 held 231-242 distinct places\nand two sets shared 87-100 of them, so \"agree\" can overstate how\nstable the verdict is where a chip offers few valid places.",
+      "properties": {
+        "draws": {
+          "title": "Draws",
+          "type": "integer"
+        },
+        "agree": {
+          "title": "Agree",
+          "type": "boolean"
+        },
+        "verdicts": {
+          "items": {
+            "enum": [
+              "supported",
+              "date_differs",
+              "not_detectable",
+              "inconclusive"
+            ],
+            "type": "string"
+          },
+          "title": "Verdicts",
+          "type": "array"
+        }
+      },
+      "required": [
+        "draws",
+        "agree",
+        "verdicts"
+      ],
+      "title": "Stability",
+      "type": "object"
+    },
+    "Track": {
+      "description": "One relative orbit, and its bracket if it sees the change.",
+      "properties": {
+        "rel_orbit": {
+          "title": "Rel Orbit",
+          "type": "integer"
+        },
+        "direction": {
+          "enum": [
+            "ascending",
+            "descending"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "platforms": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Platforms",
+          "type": "array"
+        },
+        "passes": {
+          "default": 0,
+          "title": "Passes",
+          "type": "integer"
+        },
+        "sees_change": {
+          "title": "Sees Change",
+          "type": "boolean"
+        },
+        "last_clean_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Last Clean Utc"
+        },
+        "first_changed_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Changed Utc"
+        },
+        "hours": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hours"
+        }
+      },
+      "required": [
+        "rel_orbit",
+        "direction",
+        "sees_change"
+      ],
+      "title": "Track",
+      "type": "object"
+    }
+  },
+  "description": "Everything the engine found for one claim.\n\nreasons say why a verdict is inconclusive; notes are remarks on a\ndecided verdict from options that are off by default (area_wide,\npatch_draw). notes and stability are absent while unset.",
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "label": {
+      "default": "",
+      "title": "Label",
+      "type": "string"
+    },
+    "engine": {
+      "$ref": "#/$defs/Engine"
+    },
+    "method": {
+      "$ref": "#/$defs/MethodRef"
+    },
+    "building": {
+      "$ref": "#/$defs/Building"
+    },
+    "chip": {
+      "$ref": "#/$defs/Chip"
+    },
+    "claimed": {
+      "$ref": "#/$defs/ClaimedWindow"
+    },
+    "passes": {
+      "items": {
+        "$ref": "#/$defs/Pass"
+      },
+      "title": "Passes",
+      "type": "array"
+    },
+    "tracks": {
+      "items": {
+        "$ref": "#/$defs/Track"
+      },
+      "title": "Tracks",
+      "type": "array"
+    },
+    "brackets": {
+      "$ref": "#/$defs/Brackets"
+    },
+    "verdict": {
+      "enum": [
+        "supported",
+        "date_differs",
+        "not_detectable",
+        "inconclusive"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "verdict_text": {
+      "title": "Verdict Text",
+      "type": "string"
+    },
+    "reasons": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Reasons",
+      "type": "array"
+    },
+    "limits": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Limits",
+      "type": "array"
+    },
+    "warnings": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    },
+    "patches": {
+      "$ref": "#/$defs/Patches"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notes"
+    },
+    "stability": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Stability"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "damage": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Damage"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "images": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ImageRef"
+      },
+      "title": "Images",
+      "type": "array"
+    },
+    "optical": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/OpticalScene"
+      },
+      "title": "Optical",
+      "type": "array"
+    },
+    "record": {
+      "$ref": "#/$defs/RecordRef"
+    },
+    "group": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/BuildingGroup"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "created_utc": {
+      "format": "date-time",
+      "title": "Created Utc",
+      "type": "string"
+    }
+  },
+  "required": [
+    "claim_id",
+    "record_id",
+    "engine",
+    "method",
+    "building",
+    "chip",
+    "claimed",
+    "passes",
+    "tracks",
+    "brackets",
+    "verdict",
+    "verdict_text",
+    "patches",
+    "record",
+    "created_utc"
+  ],
+  "title": "Result",
+  "type": "object"
+}

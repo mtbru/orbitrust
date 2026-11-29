@@ -1,0 +1,27 @@
+{
+  "record_id": "r-example-0001",
+  "ok": true,
+  "checked_utc": "2026-11-28T09:05:00Z",
+  "checks": [
+    {
+      "name": "signature",
+      "ok": true,
+      "detail": "Ed25519 signature matches the published key"
+    },
+    {
+      "name": "timestamp",
+      "ok": null,
+      "detail": "no timestamp token in this record"
+    },
+    {
+      "name": "copernicus_traces",
+      "ok": true,
+      "detail": "8 of 8 products found, file hashes unchanged"
+    },
+    {
+      "name": "rerun",
+      "ok": null,
+      "detail": "not requested"
+    }
+  ]
+}

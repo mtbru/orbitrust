@@ -1,0 +1,17 @@
+{
+  "default": "live",
+  "approaches": [
+    {
+      "id": "live",
+      "label": "OrbiTrust engine",
+      "url": "http://127.0.0.1:8100",
+      "note": "The real service (scripts/demo.sh start): engine, Sentinel-1 cache, signed records. It lists its methods at /api/scorers and runs the one each claim names."
+    },
+    {
+      "id": "mock",
+      "label": "Mock answers (no engine)",
+      "url": "http://127.0.0.1:8101",
+      "note": "python -m orbitrust serve --mock: fixed example answers, for building pages without the engine."
+    }
+  ]
+}

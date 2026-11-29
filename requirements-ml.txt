@@ -1,0 +1,17 @@
+# neural-network track, on top of requirements.txt
+# On an Apple-silicon Mac the plain PyPI wheels of torch use the GPU through "mps".
+# On Windows or Linux with an NVIDIA card install torch from the PyTorch index first.
+torch>=2.5
+torchvision>=0.20
+scikit-learn>=1.5
+timm>=1.0
+torchgeo>=0.10
+terratorch>=1.2
+segmentation-models-pytorch>=0.4
+planetary-computer>=1.0
+rioxarray>=0.17
+# vision track (imported from cassini-import)
+zarr>=2.18
+openeo>=0.30
+pystac-client>=0.8
+folium>=0.17

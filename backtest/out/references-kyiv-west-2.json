@@ -1,0 +1,189 @@
+[
+ {
+  "id": "way/794857075",
+  "label": "damaged",
+  "area_m2": 1581,
+  "level_A": 0.9733,
+  "found_A": true,
+  "level_B": 0.9979,
+  "found_B": true,
+  "level_C": 0.9976,
+  "found_C": true
+ },
+ {
+  "id": "way/855584561",
+  "label": "damaged",
+  "area_m2": 1069,
+  "level_A": 0.9333,
+  "found_A": false,
+  "level_B": 0.9794,
+  "found_B": true,
+  "level_C": 0.9739,
+  "found_C": true
+ },
+ {
+  "id": "way/249696131",
+  "label": "undamaged",
+  "area_m2": 1408,
+  "level_A": 0.5267,
+  "found_A": false,
+  "level_B": 0.5942,
+  "found_B": false,
+  "level_C": 0.5548,
+  "found_C": false
+ },
+ {
+  "id": "way/1112913134",
+  "label": "undamaged",
+  "area_m2": 1398,
+  "level_A": 0.84,
+  "found_A": false,
+  "level_B": 0.8409,
+  "found_B": false,
+  "level_C": 0.8894,
+  "found_C": false
+ },
+ {
+  "id": "way/1232646578",
+  "label": "undamaged",
+  "area_m2": 1838,
+  "level_A": 0.4333,
+  "found_A": false,
+  "level_B": 0.3862,
+  "found_B": false,
+  "level_C": 0.3926,
+  "found_C": false
+ },
+ {
+  "id": "way/313400803",
+  "label": "damaged",
+  "area_m2": 3176,
+  "level_A": 0.9767,
+  "found_A": false,
+  "level_B": 0.9994,
+  "found_B": true,
+  "level_C": 0.9997,
+  "found_C": true
+ },
+ {
+  "id": "way/313400981",
+  "label": "damaged",
+  "area_m2": 1095,
+  "level_A": 0.8267,
+  "found_A": false,
+  "level_B": 0.8712,
+  "found_B": false,
+  "level_C": 0.8655,
+  "found_C": false
+ },
+ {
+  "id": "way/313400908",
+  "label": "undamaged",
+  "area_m2": 1116,
+  "level_A": 0.7667,
+  "found_A": false,
+  "level_B": 0.7159,
+  "found_B": false,
+  "level_C": 0.7615,
+  "found_C": false
+ },
+ {
+  "id": "way/1035506525",
+  "label": "undamaged",
+  "area_m2": 1602,
+  "level_A": 0.5967,
+  "found_A": false,
+  "level_B": 0.5467,
+  "found_B": false,
+  "level_C": 0.6121,
+  "found_C": false
+ },
+ {
+  "id": "way/313400839",
+  "label": "damaged",
+  "area_m2": 4932,
+  "level_A": 1.0,
+  "found_A": true,
+  "level_B": 1.0,
+  "found_B": true,
+  "level_C": 1.0,
+  "found_C": true
+ },
+ {
+  "id": "way/1474446688",
+  "label": "undamaged",
+  "area_m2": 3396,
+  "level_A": 0.7733,
+  "found_A": false,
+  "level_B": 0.7914,
+  "found_B": false,
+  "level_C": 0.8503,
+  "found_C": false
+ },
+ {
+  "id": "way/313400832",
+  "label": "damaged",
+  "area_m2": 1397,
+  "level_A": 0.96,
+  "found_A": false,
+  "level_B": 0.9839,
+  "found_B": false,
+  "level_C": 0.9878,
+  "found_C": false
+ },
+ {
+  "id": "way/313400851",
+  "label": "damaged",
+  "area_m2": 1089,
+  "level_A": 0.7467,
+  "found_A": false,
+  "level_B": 0.7167,
+  "found_B": false,
+  "level_C": 0.7421,
+  "found_C": false
+ },
+ {
+  "id": "way/313400875",
+  "label": "damaged",
+  "area_m2": 1597,
+  "level_A": 0.9933,
+  "found_A": true,
+  "level_B": 0.9977,
+  "found_B": true,
+  "level_C": 0.9977,
+  "found_C": true
+ },
+ {
+  "id": "way/313400845",
+  "label": "damaged",
+  "area_m2": 3123,
+  "level_A": 0.9933,
+  "found_A": true,
+  "level_B": 0.9994,
+  "found_B": true,
+  "level_C": 0.9997,
+  "found_C": true
+ },
+ {
+  "id": "way/600355696",
+  "label": "damaged",
+  "area_m2": 1740,
+  "level_A": 0.9167,
+  "found_A": false,
+  "level_B": 0.9544,
+  "found_B": false,
+  "level_C": 0.9633,
+  "found_C": false
+ },
+ {
+  "id": "way/313400900",
+  "label": "damaged",
+  "area_m2": 2814,
+  "level_A": 0.9533,
+  "found_A": false,
+  "level_B": 0.96,
+  "found_B": true,
+  "level_C": 0.9762,
+  "found_C": true
+ }
+]

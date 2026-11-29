@@ -1,0 +1,5 @@
+{
+  "algorithm": "Ed25519",
+  "key_id": "example",
+  "public_key": "example-not-a-real-key"
+}

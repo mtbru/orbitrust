@@ -1,0 +1,124 @@
+{
+  "batch_id": "batch-example",
+  "label": "Example only: demo batch",
+  "created_utc": "2026-11-28T09:00:00Z",
+  "state": "done",
+  "rows_done": 5,
+  "rows_total": 5,
+  "bbox": [
+    25.6476,
+    49.0701,
+    36.33462,
+    50.45
+  ],
+  "counts": {
+    "supported": 2,
+    "date_differs": 1,
+    "not_detectable": 1,
+    "inconclusive": 1
+  },
+  "groups": [
+    {
+      "building_id": "case/kharkiv_epicentr",
+      "claim_ids": [
+        "demo-0001",
+        "demo-0002"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "claim_id": "demo-0001",
+      "label": "Example only: Epicentr K, Heroiv Pratsi St, Kharkiv",
+      "record_id": "r-example-0001",
+      "building_id": "case/kharkiv_epicentr",
+      "area_m2": 11198.9,
+      "claimed_date": "2024-05-25",
+      "verdict": "supported",
+      "reasons": [],
+      "bracket_from_utc": "2024-05-24T15:21:23.038331Z",
+      "bracket_to_utc": "2024-05-29T15:29:34.766946Z",
+      "needs_review": false,
+      "priority": 1.0,
+      "group_size": 2,
+      "thumbnail_url": "/api/results/demo-0001/images/optical_after.png",
+      "lat": 50.02811,
+      "lon": 36.33462
+    },
+    {
+      "claim_id": "demo-0002",
+      "label": "Example only: second claim in the same building",
+      "record_id": "r-example-0001",
+      "building_id": "case/kharkiv_epicentr",
+      "area_m2": 11198.9,
+      "claimed_date": "2024-05-25",
+      "verdict": "supported",
+      "reasons": [],
+      "bracket_from_utc": "2024-05-24T15:21:23.038331Z",
+      "bracket_to_utc": "2024-05-29T15:29:34.766946Z",
+      "needs_review": false,
+      "priority": 1.0,
+      "group_size": 2,
+      "thumbnail_url": "/api/results/demo-0001/images/optical_after.png",
+      "lat": 50.02811,
+      "lon": 36.33462
+    },
+    {
+      "claim_id": "demo-0003",
+      "label": "Example only: Amstor, Kremenchuk, wrong date on purpose",
+      "record_id": "r-example-0003",
+      "building_id": "osm-way-177581749",
+      "area_m2": 11797,
+      "claimed_date": "2022-06-20",
+      "verdict": "date_differs",
+      "reasons": [],
+      "bracket_from_utc": "2022-06-26T15:37:18Z",
+      "bracket_to_utc": "2022-06-30T03:56:05Z",
+      "needs_review": true,
+      "priority": 0.9967,
+      "group_size": 1,
+      "thumbnail_url": null,
+      "lat": 49.0701,
+      "lon": 33.4249
+    },
+    {
+      "claim_id": "demo-0004",
+      "label": "Example only: made-up warehouse",
+      "record_id": "r-example-0004",
+      "building_id": "example-building-4",
+      "area_m2": 5400,
+      "claimed_date": "2025-03-10",
+      "verdict": "not_detectable",
+      "reasons": [],
+      "bracket_from_utc": null,
+      "bracket_to_utc": null,
+      "needs_review": true,
+      "priority": 0.6133,
+      "group_size": 1,
+      "thumbnail_url": null,
+      "lat": 50.45,
+      "lon": 30.52
+    },
+    {
+      "claim_id": "demo-0005",
+      "label": "Example only: vul. Stusa 8, Ternopil",
+      "record_id": "r-example-0005",
+      "building_id": "osm-way-232875996",
+      "area_m2": 319,
+      "claimed_date": "2025-11-19",
+      "verdict": "inconclusive",
+      "reasons": [
+        "too small"
+      ],
+      "bracket_from_utc": null,
+      "bracket_to_utc": null,
+      "needs_review": true,
+      "priority": 0.9733,
+      "group_size": 1,
+      "thumbnail_url": null,
+      "lat": 49.5581,
+      "lon": 25.6476
+    }
+  ],
+  "priority_scorer": "departure_cnn"
+}

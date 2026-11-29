@@ -1,0 +1,95 @@
+{
+  "version": "0.1.0",
+  "parameters": {
+    "normal_start_days": -180,
+    "normal_end_days": -30,
+    "test_start_days": -30,
+    "test_end_days": 45,
+    "chip_side_m": 3000,
+    "pixel_m": 10,
+    "cell_pixels": 3,
+    "min_valid_share": 0.99,
+    "pass_quality": 1.0,
+    "leave_out_flagged": 0.0,
+    "rfi_margin_s": 3.0,
+    "swath_margin": 0.05,
+    "min_normal_passes": 8,
+    "spread_floor_db": 0.3,
+    "footprint_buffer_m": 20,
+    "min_building_cells": 6,
+    "top_share": 0.25,
+    "patches": 300,
+    "min_patches": 100,
+    "built_up_share": 0.8,
+    "rank_changed": 0.99,
+    "rank_clean": 0.9,
+    "rank_lasting": 0.95,
+    "lasting_within_passes": 2,
+    "area_wide_share": 0.3,
+    "normal_shift_check": 1.0,
+    "claim_timezone": "Europe/Kyiv",
+    "claim_tolerance_hours": 48,
+    "min_footprint_m2": 2000,
+    "not_detectable_passes": 3,
+    "not_detectable_tracks": 2,
+    "min_event_age_days": 30,
+    "request_timeout_s": 60,
+    "request_retries": 4,
+    "context_radius_km": 2.0,
+    "context_days_before": 3,
+    "context_days_after": 3,
+    "max_buildings_per_area": 500,
+    "max_geocode_hits": 5,
+    "default_scorer": "departure"
+  },
+  "verdicts": [
+    {
+      "verdict": "supported",
+      "colour": "green",
+      "headline": "Date supported",
+      "en": "The building changed in the window below, which includes the stated date.",
+      "uk": null
+    },
+    {
+      "verdict": "date_differs",
+      "colour": "amber",
+      "headline": "Date differs",
+      "en": "The building changed in the window below, which does not include the stated date. For review by a person.",
+      "uk": null
+    },
+    {
+      "verdict": "not_detectable",
+      "colour": "grey",
+      "headline": "Not detectable",
+      "en": "No lasting change at this sensitivity. That does not rule damage out.",
+      "uk": null
+    },
+    {
+      "verdict": "inconclusive",
+      "colour": "grey",
+      "headline": "Inconclusive",
+      "en": "{reasons}.",
+      "uk": null
+    }
+  ],
+  "reasons": {
+    "too_small": "the building is too small for 10 m radar pixels",
+    "too_few_patches": "too few comparable places around the building",
+    "change_before": "the building already changed before the test period",
+    "thin_normal": "too few earlier passes to know what normal looks like",
+    "too_few_passes": "too few radar passes after the claimed date",
+    "unconfirmed": "a change appears but no later pass confirms it yet",
+    "no_clean_pass": "no pass shows the building unchanged before the change",
+    "area_wide": "area-wide change: more than 30% of the comparable places changed on the same passes"
+  },
+  "limits": [
+    "The record shows when a lasting change appeared in Sentinel-1 radar images. It does not show the cause, the cost, or who owns the building.",
+    "Buildings below about 2,000 m² are too small for 10 m radar pixels; for them the result is always inconclusive.",
+    "A missed detection says nothing about whether damage occurred.",
+    "The record supports photos, witness statements and official acts; it does not replace them."
+  ],
+  "credits": [
+    "Contains modified Copernicus Sentinel data {year}",
+    "Building outlines © OpenStreetMap contributors (ODbL)"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "$defs": {
+    "OpticalScene": {
+      "description": "A Sentinel-2 scene over the chip; used_for marks the pictures.",
+      "properties": {
+        "time_utc": {
+          "format": "date-time",
+          "title": "Time Utc",
+          "type": "string"
+        },
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "product": {
+          "title": "Product",
+          "type": "string"
+        },
+        "cloud_cover_tile": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cloud Cover Tile"
+        },
+        "cloud_share_chip": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cloud Share Chip"
+        },
+        "used_for": {
+          "anyOf": [
+            {
+              "enum": [
+                "before",
+                "after"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Used For"
+        }
+      },
+      "required": [
+        "time_utc",
+        "platform",
+        "product"
+      ],
+      "title": "OpticalScene",
+      "type": "object"
+    },
+    "PassInfo": {
+      "properties": {
+        "time_utc": {
+          "format": "date-time",
+          "title": "Time Utc",
+          "type": "string"
+        },
+        "platform": {
+          "title": "Platform",
+          "type": "string"
+        },
+        "rel_orbit": {
+          "title": "Rel Orbit",
+          "type": "integer"
+        },
+        "direction": {
+          "enum": [
+            "ascending",
+            "descending"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "product": {
+          "title": "Product",
+          "type": "string"
+        }
+      },
+      "required": [
+        "time_utc",
+        "platform",
+        "rel_orbit",
+        "direction",
+        "product"
+      ],
+      "title": "PassInfo",
+      "type": "object"
+    },
+    "Pin": {
+      "description": "A point on the map in EPSG:4326.",
+      "properties": {
+        "lat": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Lon",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lat",
+        "lon"
+      ],
+      "title": "Pin",
+      "type": "object"
+    }
+  },
+  "description": "Which passes exist over a place, before any claim is run.",
+  "properties": {
+    "centre": {
+      "$ref": "#/$defs/Pin"
+    },
+    "from_utc": {
+      "format": "date-time",
+      "title": "From Utc",
+      "type": "string"
+    },
+    "to_utc": {
+      "format": "date-time",
+      "title": "To Utc",
+      "type": "string"
+    },
+    "sentinel1": {
+      "items": {
+        "$ref": "#/$defs/PassInfo"
+      },
+      "title": "Sentinel1",
+      "type": "array"
+    },
+    "sentinel2": {
+      "items": {
+        "$ref": "#/$defs/OpticalScene"
+      },
+      "title": "Sentinel2",
+      "type": "array"
+    },
+    "passes_per_track": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Passes Per Track",
+      "type": "object"
+    }
+  },
+  "required": [
+    "centre",
+    "from_utc",
+    "to_utc",
+    "sentinel1",
+    "sentinel2",
+    "passes_per_track"
+  ],
+  "title": "Coverage",
+  "type": "object"
+}

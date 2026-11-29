@@ -1,0 +1,9 @@
+cnn_c12: orbitrust.learned.Net on 11 by 11 windows
+of signed VV and VH departures (30 m cells), built by ml/learned/build_windows.py.
+Positives: 'after' windows of UNOSAT classes [1, 2].
+Negatives: 'after' windows at OSM buildings without a point and class 6 points,
+and 'before' windows at every point of classes 1 to 4.
+Split: ml/split.json; train ['UKR1', 'UKR3', 'UKR4', 'UKR5', 'UKR7', 'UKR10', 'UKR11', 'UKR12', 'UKR14', 'UKR16', 'UKR18'], epoch chosen on ['UKR2']
+by the AUC of classes 1 and 2; test areas never read.
+Train 40494 windows (23326 positive); best validation AUC
+0.7648; 15 epochs in 131.1 s on cpu; commit 17eef45.

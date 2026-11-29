@@ -1,0 +1,29 @@
+{
+  "claim_id": "demo-0001",
+  "radius_km": 2.0,
+  "days_before": 3,
+  "days_after": 3,
+  "note": "Independent reports near this place, for orientation only; they say nothing about this building.",
+  "items": [
+    {
+      "source": "viina",
+      "kind": "air strike report",
+      "time_utc": null,
+      "event_date": "2024-05-25",
+      "distance_km": 0.0,
+      "text": "Example only: news report naming the site",
+      "url": null,
+      "licence": "ODbL (VIINA)"
+    },
+    {
+      "source": "firms",
+      "kind": "fire detection",
+      "time_utc": "2024-05-25T23:10:00Z",
+      "event_date": "2024-05-25",
+      "distance_km": 0.4,
+      "text": "Example only: VIIRS hot spot",
+      "url": null,
+      "licence": "NASA FIRMS, open"
+    }
+  ]
+}

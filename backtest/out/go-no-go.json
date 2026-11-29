@@ -1,0 +1,384 @@
+[
+ {
+  "key": "kharkiv_epicentr",
+  "name": "Epicentr K hypermarket, Heroiv Pratsi St (now Neskorenykh St), Kharkiv",
+  "event_utc": "2024-05-25T13:00:00Z",
+  "area_m2": 11198.9,
+  "cells": 25,
+  "passes": 37,
+  "valid_passes": 37,
+  "scorers": {
+   "bright": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.4067,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "date_differs": 1,
+     "inconclusive": 1
+    }
+   },
+   "departure": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.78,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "departure_all": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.61,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 17,
+     "inconclusive": 2,
+     "date_differs": 1
+    }
+   },
+   "departure_drop": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.0733,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "departure_meanstd": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.55,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "departure_rss": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.7833,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "date_differs",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "departure_vv": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.77,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "inconclusive": 1
+    }
+   },
+   "logratio": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.9767,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "inconclusive": 1
+    }
+   },
+   "pixel": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.44,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   }
+  }
+ }
+]

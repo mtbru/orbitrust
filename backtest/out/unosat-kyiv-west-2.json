@@ -1,0 +1,2107 @@
+{
+ "name": "kyiv-west-2",
+ "chip": "32636_301710_5606010_3000",
+ "claimed": "2022-03-25",
+ "scorers": {
+  "bright": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8258,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6067,
+     "max_rank_before": 0.8367
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.92,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.93,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9567,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9733,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6833,
+     "max_rank_before": 0.9133
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.66,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9233,
+     "max_rank_before": 0.94
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "date_differs",
+     "max_rank_after": 0.99,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9267,
+     "max_rank_before": 0.9833
+    }
+   ]
+  },
+  "departure": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8712,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.9667
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7133,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9267,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9133,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.94
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9067,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8833,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.99,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.83,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.9633
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 0.9967
+    }
+   ]
+  },
+  "departure_all": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.9394,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.92
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6,
+     "max_rank_before": 0.9267
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9133,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.94,
+     "max_rank_before": 0.9167
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9667
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.97,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8467,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7333,
+     "max_rank_before": 0.8867
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9667
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9767,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.91,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 1.0
+    }
+   ]
+  },
+  "departure_drop": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.4318,
+    "detected_damaged": 1,
+    "detected_undamaged": 0,
+    "recall": 0.091,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.4367,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.83,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.93,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.97,
+     "max_rank_before": 0.9633
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.68,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9233,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8133,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.87,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.96,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.72,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.64,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.95,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6833,
+     "max_rank_before": 0.8767
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9433,
+     "max_rank_before": 0.9933
+    }
+   ]
+  },
+  "departure_meanstd": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.9091,
+    "detected_damaged": 3,
+    "detected_undamaged": 0,
+    "recall": 0.273,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9467,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6233,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.96,
+     "max_rank_before": 0.92
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9533,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "supported",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9567,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.5867,
+     "max_rank_before": 0.9433
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9067,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9233,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.92,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9767,
+     "max_rank_before": 0.9733
+    }
+   ]
+  },
+  "departure_rss": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.7955,
+    "detected_damaged": 3,
+    "detected_undamaged": 0,
+    "recall": 0.273,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.9633
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6767,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9233,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9567,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "supported",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.9567
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.94,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9067,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8,
+     "max_rank_before": 0.95
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8567,
+     "max_rank_before": 0.9567
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 1.0
+    }
+   ]
+  },
+  "departure_vv": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8106,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9433,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8367,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8167,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.93,
+     "max_rank_before": 0.9433
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9167,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9367,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7667,
+     "max_rank_before": 0.8833
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8367,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.9567
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9767,
+     "max_rank_before": 0.9767
+    }
+   ]
+  },
+  "logratio": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8182,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9733,
+     "max_rank_before": 0.9467
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8967,
+     "max_rank_before": 0.88
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.5633,
+     "max_rank_before": 0.7633
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7967,
+     "max_rank_before": 0.9267
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9133,
+     "max_rank_before": 0.8567
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.92
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7967,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8967,
+     "max_rank_before": 0.93
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9667,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "supported",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 1.0
+    }
+   ]
+  },
+  "pixel": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8636,
+    "detected_damaged": 1,
+    "detected_undamaged": 0,
+    "recall": 0.091,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9233,
+     "max_rank_before": 0.94
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8633,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8933,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9267,
+     "max_rank_before": 0.8733
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9133,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.93,
+     "max_rank_before": 0.9367
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.79,
+     "max_rank_before": 0.9633
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9767,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9667,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9467,
+     "max_rank_before": 0.9933
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9433,
+     "max_rank_before": 0.9733
+    }
+   ]
+  },
+  "departure_smooth": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8485,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9767,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.5367,
+     "max_rank_before": 0.95
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8033,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.82,
+     "max_rank_before": 0.95
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9667,
+     "max_rank_before": 0.96
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9667,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7667,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8267,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8867,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.96
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 1.0
+    }
+   ]
+  },
+  "departure_pooled": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.7803,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6967,
+     "max_rank_before": 0.9133
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7933,
+     "max_rank_before": 0.8833
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9433,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.92,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.7267,
+     "max_rank_before": 0.9633
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.96,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.94,
+     "max_rank_before": 0.9733
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "date_differs",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.95,
+     "max_rank_before": 1.0
+    }
+   ]
+  },
+  "departure_half": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.9318,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.9467
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6733,
+     "max_rank_before": 0.9667
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.92,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.93,
+     "max_rank_before": 0.9367
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9367
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.95,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.85,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.82,
+     "max_rank_before": 0.9367
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9567
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.85,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 1.0
+    }
+   ]
+  },
+  "departure_medstd": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8939,
+    "detected_damaged": 3,
+    "detected_undamaged": 0,
+    "recall": 0.273,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.95,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6267,
+     "max_rank_before": 0.98
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.93,
+     "max_rank_before": 0.94
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9533,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "supported",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.9867
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9433,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6233,
+     "max_rank_before": 0.9433
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8867,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.96,
+     "max_rank_before": 0.96
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.91,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.98,
+     "max_rank_before": 0.9733
+    }
+   ]
+  },
+  "departure_meanmad": {
+   "summary": {
+    "damaged": 11,
+    "undamaged": 6,
+    "auc_max_rank_after": 0.8939,
+    "detected_damaged": 2,
+    "detected_undamaged": 0,
+    "recall": 0.182,
+    "false_alarm_rate": 0.0,
+    "precision": 1.0
+   },
+   "rows": [
+    {
+     "id": "way/794857075",
+     "label": "damaged",
+     "area_m2": 1581,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.99,
+     "max_rank_before": 0.9633
+    },
+    {
+     "id": "way/855584561",
+     "label": "damaged",
+     "area_m2": 1069,
+     "verdict": "inconclusive",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/249696131",
+     "label": "undamaged",
+     "area_m2": 1408,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.6567,
+     "max_rank_before": 0.9767
+    },
+    {
+     "id": "way/1112913134",
+     "label": "undamaged",
+     "area_m2": 1398,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9567,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/1232646578",
+     "label": "undamaged",
+     "area_m2": 1838,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.88,
+     "max_rank_before": 0.93
+    },
+    {
+     "id": "way/313400803",
+     "label": "damaged",
+     "area_m2": 3176,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.96
+    },
+    {
+     "id": "way/313400981",
+     "label": "damaged",
+     "area_m2": 1095,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9233,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400908",
+     "label": "undamaged",
+     "area_m2": 1116,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8967,
+     "max_rank_before": 0.9833
+    },
+    {
+     "id": "way/1035506525",
+     "label": "undamaged",
+     "area_m2": 1602,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.87,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400839",
+     "label": "damaged",
+     "area_m2": 4932,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/1474446688",
+     "label": "undamaged",
+     "area_m2": 3396,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9833,
+     "max_rank_before": 0.99
+    },
+    {
+     "id": "way/313400832",
+     "label": "damaged",
+     "area_m2": 1397,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 0.9967
+    },
+    {
+     "id": "way/313400851",
+     "label": "damaged",
+     "area_m2": 1089,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.8567,
+     "max_rank_before": 0.9533
+    },
+    {
+     "id": "way/313400875",
+     "label": "damaged",
+     "area_m2": 1597,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9933,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/313400845",
+     "label": "damaged",
+     "area_m2": 3123,
+     "verdict": "supported",
+     "max_rank_after": 1.0,
+     "max_rank_before": 1.0
+    },
+    {
+     "id": "way/600355696",
+     "label": "damaged",
+     "area_m2": 1740,
+     "verdict": "inconclusive",
+     "max_rank_after": 0.9967,
+     "max_rank_before": 0.97
+    },
+    {
+     "id": "way/313400900",
+     "label": "damaged",
+     "area_m2": 2814,
+     "verdict": "not_detectable",
+     "max_rank_after": 0.9867,
+     "max_rank_before": 0.9967
+    }
+   ]
+  }
+ }
+}

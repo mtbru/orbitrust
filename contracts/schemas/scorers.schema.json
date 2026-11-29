@@ -1,0 +1,74 @@
+{
+  "$defs": {
+    "ScorerInfo": {
+      "description": "One detection method a claim may name, and whether it runs here.",
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "classical",
+            "learned"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "available": {
+          "title": "Available",
+          "type": "boolean"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "name",
+        "label",
+        "kind",
+        "available"
+      ],
+      "title": "ScorerInfo",
+      "type": "object"
+    }
+  },
+  "description": "The methods of this service; default runs when a claim names none.",
+  "properties": {
+    "default": {
+      "type": "string",
+      "title": "Default"
+    },
+    "scorers": {
+      "items": {
+        "$ref": "#/$defs/ScorerInfo"
+      },
+      "title": "Scorers",
+      "type": "array"
+    }
+  },
+  "required": [
+    "default",
+    "scorers"
+  ],
+  "title": "ScorerList",
+  "type": "object"
+}

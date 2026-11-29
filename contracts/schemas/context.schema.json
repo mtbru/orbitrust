@@ -1,0 +1,113 @@
+{
+  "$defs": {
+    "ContextItem": {
+      "description": "An independent report near the place, for orientation only.",
+      "properties": {
+        "source": {
+          "enum": [
+            "viina",
+            "firms",
+            "ucdp"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "time_utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Time Utc"
+        },
+        "event_date": {
+          "format": "date",
+          "title": "Event Date",
+          "type": "string"
+        },
+        "distance_km": {
+          "title": "Distance Km",
+          "type": "number"
+        },
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "licence": {
+          "default": "",
+          "title": "Licence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "kind",
+        "event_date",
+        "distance_km"
+      ],
+      "title": "ContextItem",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "radius_km": {
+      "title": "Radius Km",
+      "type": "number"
+    },
+    "days_before": {
+      "title": "Days Before",
+      "type": "integer"
+    },
+    "days_after": {
+      "title": "Days After",
+      "type": "integer"
+    },
+    "note": {
+      "title": "Note",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/ContextItem"
+      },
+      "title": "Items",
+      "type": "array"
+    }
+  },
+  "required": [
+    "claim_id",
+    "radius_km",
+    "days_before",
+    "days_after",
+    "note",
+    "items"
+  ],
+  "title": "Context",
+  "type": "object"
+}

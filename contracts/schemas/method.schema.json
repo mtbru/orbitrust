@@ -1,0 +1,132 @@
+{
+  "$defs": {
+    "VerdictText": {
+      "description": "headline: the verdict in a few words, printed large. en: the line\nunder it; inconclusive's is a template, {reasons} = the reason\nphrases (MethodInfo.reasons) joined with \"; \", first letter capital.",
+      "properties": {
+        "verdict": {
+          "enum": [
+            "supported",
+            "date_differs",
+            "not_detectable",
+            "inconclusive"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        },
+        "colour": {
+          "title": "Colour",
+          "type": "string"
+        },
+        "headline": {
+          "title": "Headline",
+          "type": "string"
+        },
+        "en": {
+          "title": "En",
+          "type": "string"
+        },
+        "uk": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uk"
+        }
+      },
+      "required": [
+        "verdict",
+        "colour",
+        "headline",
+        "en"
+      ],
+      "title": "VerdictText",
+      "type": "object"
+    }
+  },
+  "description": "Wording and parameters, so no screen hard-codes them.\n\nreference as in MethodRef: absent means \"same_pass\".",
+  "properties": {
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "parameters": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Parameters",
+      "type": "object"
+    },
+    "reference": {
+      "anyOf": [
+        {
+          "enum": [
+            "same_pass",
+            "centred_history"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reference"
+    },
+    "verdicts": {
+      "items": {
+        "$ref": "#/$defs/VerdictText"
+      },
+      "title": "Verdicts",
+      "type": "array"
+    },
+    "reasons": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "Reason code (Result.reasons) to its phrase.",
+      "title": "Reasons",
+      "type": "object"
+    },
+    "limits": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limits",
+      "type": "array"
+    },
+    "credits": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Credits",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "parameters",
+    "verdicts",
+    "limits",
+    "credits"
+  ],
+  "title": "MethodInfo",
+  "type": "object"
+}

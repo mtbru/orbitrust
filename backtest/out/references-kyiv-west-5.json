@@ -1,0 +1,123 @@
+[
+ {
+  "id": "way/431947309",
+  "label": "undamaged",
+  "area_m2": 1043,
+  "level_A": 0.4433,
+  "found_A": false,
+  "level_B": 0.4539,
+  "found_B": false,
+  "level_C": 0.4415,
+  "found_C": false
+ },
+ {
+  "id": "way/433431011",
+  "label": "undamaged",
+  "area_m2": 1491,
+  "level_A": 0.79,
+  "found_A": false,
+  "level_B": 0.711,
+  "found_B": false,
+  "level_C": 0.8005,
+  "found_C": false
+ },
+ {
+  "id": "way/433430899",
+  "label": "undamaged",
+  "area_m2": 1112,
+  "level_A": 0.7467,
+  "found_A": false,
+  "level_B": 0.5491,
+  "found_B": false,
+  "level_C": 0.6969,
+  "found_C": false
+ },
+ {
+  "id": "way/310697224",
+  "label": "damaged",
+  "area_m2": 9343,
+  "level_A": 0.66,
+  "found_A": false,
+  "level_B": 0.5444,
+  "found_B": false,
+  "level_C": 0.6786,
+  "found_C": false
+ },
+ {
+  "id": "way/431766302",
+  "label": "damaged",
+  "area_m2": 6877,
+  "level_A": 1.0,
+  "found_A": true,
+  "level_B": 1.0,
+  "found_B": true,
+  "level_C": 1.0,
+  "found_C": true
+ },
+ {
+  "id": "way/431766419",
+  "label": "undamaged",
+  "area_m2": 2007,
+  "level_A": 0.78,
+  "found_A": false,
+  "level_B": 0.8318,
+  "found_B": false,
+  "level_C": 0.833,
+  "found_C": false
+ },
+ {
+  "id": "way/310697232",
+  "label": "undamaged",
+  "area_m2": 1670,
+  "level_A": 0.5667,
+  "found_A": false,
+  "level_B": 0.48,
+  "found_B": false,
+  "level_C": 0.5664,
+  "found_C": false
+ },
+ {
+  "id": "way/310697225",
+  "label": "undamaged",
+  "area_m2": 2885,
+  "level_A": 0.7833,
+  "found_A": false,
+  "level_B": 0.7885,
+  "found_B": false,
+  "level_C": 0.8172,
+  "found_C": false
+ },
+ {
+  "id": "way/431766396",
+  "label": "damaged",
+  "area_m2": 1619,
+  "level_A": 0.9933,
+  "found_A": true,
+  "level_B": 0.9952,
+  "found_B": true,
+  "level_C": 0.9952,
+  "found_C": true
+ },
+ {
+  "id": "way/431766307",
+  "label": "damaged",
+  "area_m2": 28623,
+  "level_A": 1.0,
+  "found_A": true,
+  "level_B": 1.0,
+  "found_B": true,
+  "level_C": 1.0,
+  "found_C": true
+ },
+ {
+  "id": "way/431766326",
+  "label": "undamaged",
+  "area_m2": 2808,
+  "level_A": 0.82,
+  "found_A": false,
+  "level_B": 0.7895,
+  "found_B": false,
+  "level_C": 0.8041,
+  "found_C": false
+ }
+]

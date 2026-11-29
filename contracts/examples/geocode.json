@@ -1,0 +1,12 @@
+{
+  "query": "Epicentr Heroiv Pratsi Kharkiv",
+  "hits": [
+    {
+      "label": "Example only: Epicentr K, Heroiv Pratsi St, Kharkiv",
+      "lat": 50.02811,
+      "lon": 36.33462,
+      "kind": "retail"
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors"
+}

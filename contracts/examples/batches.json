@@ -1,0 +1,17 @@
+{
+  "batches": [
+    {
+      "batch_id": "batch-example",
+      "label": "Example only: demo batch",
+      "created_utc": "2026-11-28T09:00:00Z",
+      "state": "done",
+      "rows_total": 5,
+      "counts": {
+        "supported": 2,
+        "date_differs": 1,
+        "not_detectable": 1,
+        "inconclusive": 1
+      }
+    }
+  ]
+}

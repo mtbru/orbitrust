@@ -1,0 +1,64 @@
+{
+  "description": "What the check page shows first when opened from a QR code.",
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "label": {
+      "default": "",
+      "title": "Label",
+      "type": "string"
+    },
+    "building_id": {
+      "title": "Building Id",
+      "type": "string"
+    },
+    "verdict": {
+      "enum": [
+        "supported",
+        "date_differs",
+        "not_detectable",
+        "inconclusive"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "issued_utc": {
+      "format": "date-time",
+      "title": "Issued Utc",
+      "type": "string"
+    },
+    "signed": {
+      "title": "Signed",
+      "type": "boolean"
+    },
+    "timestamped": {
+      "title": "Timestamped",
+      "type": "boolean"
+    },
+    "files": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Files",
+      "type": "array"
+    }
+  },
+  "required": [
+    "record_id",
+    "claim_id",
+    "building_id",
+    "verdict",
+    "issued_utc",
+    "signed",
+    "timestamped"
+  ],
+  "title": "Record",
+  "type": "object"
+}

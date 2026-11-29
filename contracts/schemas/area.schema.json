@@ -1,0 +1,169 @@
+{
+  "$defs": {
+    "AreaBuilding": {
+      "properties": {
+        "building_id": {
+          "title": "Building Id",
+          "type": "string"
+        },
+        "area_m2": {
+          "title": "Area M2",
+          "type": "number"
+        },
+        "footprint": {
+          "additionalProperties": true,
+          "title": "Footprint",
+          "type": "object"
+        },
+        "class": {
+          "enum": [
+            "lasting_change",
+            "no_change_seen",
+            "cannot_be_judged"
+          ],
+          "title": "Class",
+          "type": "string"
+        },
+        "window": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AreaWindow"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "changed_share": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Changed Share"
+        },
+        "probability": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Probability"
+        }
+      },
+      "required": [
+        "building_id",
+        "area_m2",
+        "footprint",
+        "class"
+      ],
+      "title": "AreaBuilding",
+      "type": "object"
+    },
+    "AreaValue": {
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "label"
+      ],
+      "title": "AreaValue",
+      "type": "object"
+    },
+    "AreaWindow": {
+      "properties": {
+        "from_utc": {
+          "format": "date-time",
+          "title": "From Utc",
+          "type": "string"
+        },
+        "to_utc": {
+          "format": "date-time",
+          "title": "To Utc",
+          "type": "string"
+        }
+      },
+      "required": [
+        "from_utc",
+        "to_utc"
+      ],
+      "title": "AreaWindow",
+      "type": "object"
+    }
+  },
+  "description": "Every building in the claim's view, each checked on its own.",
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "claimed_date": {
+      "format": "date",
+      "title": "Claimed Date",
+      "type": "string"
+    },
+    "scorer": {
+      "title": "Scorer",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/AreaValue"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "buildings": {
+      "items": {
+        "$ref": "#/$defs/AreaBuilding"
+      },
+      "title": "Buildings",
+      "type": "array"
+    },
+    "truncated": {
+      "default": false,
+      "title": "Truncated",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "claim_id",
+    "claimed_date",
+    "scorer",
+    "buildings"
+  ],
+  "title": "AreaAnswer",
+  "type": "object"
+}

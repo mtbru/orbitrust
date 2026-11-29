@@ -1,0 +1,66 @@
+{
+  "$defs": {
+    "BatchSummary": {
+      "properties": {
+        "batch_id": {
+          "title": "Batch Id",
+          "type": "string"
+        },
+        "label": {
+          "default": "",
+          "title": "Label",
+          "type": "string"
+        },
+        "created_utc": {
+          "format": "date-time",
+          "title": "Created Utc",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "queued",
+            "running",
+            "done",
+            "failed"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "rows_total": {
+          "title": "Rows Total",
+          "type": "integer"
+        },
+        "counts": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Counts",
+          "type": "object"
+        }
+      },
+      "required": [
+        "batch_id",
+        "created_utc",
+        "state",
+        "rows_total",
+        "counts"
+      ],
+      "title": "BatchSummary",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "batches": {
+      "items": {
+        "$ref": "#/$defs/BatchSummary"
+      },
+      "title": "Batches",
+      "type": "array"
+    }
+  },
+  "required": [
+    "batches"
+  ],
+  "title": "BatchList",
+  "type": "object"
+}

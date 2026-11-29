@@ -1,0 +1,34 @@
+[
+ {
+  "share": 0.125,
+  "places": 887,
+  "windows": 5033,
+  "positives": 2899,
+  "best_validation_auc": 0.7608,
+  "seconds": 36.7
+ },
+ {
+  "share": 0.25,
+  "places": 1774,
+  "windows": 10141,
+  "positives": 5862,
+  "best_validation_auc": 0.7606,
+  "seconds": 34.6
+ },
+ {
+  "share": 0.5,
+  "places": 3549,
+  "windows": 20458,
+  "positives": 11909,
+  "best_validation_auc": 0.7576,
+  "seconds": 98.3
+ },
+ {
+  "share": 1.0,
+  "places": 7098,
+  "windows": 40494,
+  "positives": 23326,
+  "best_validation_auc": 0.7637,
+  "seconds": 194.2
+ }
+]

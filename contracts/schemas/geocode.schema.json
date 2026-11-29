@@ -1,0 +1,69 @@
+{
+  "$defs": {
+    "GeocodeHit": {
+      "properties": {
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "lat": {
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "title": "Lon",
+          "type": "number"
+        },
+        "kind": {
+          "default": "",
+          "title": "Kind",
+          "type": "string"
+        },
+        "osm_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Osm Id"
+        }
+      },
+      "required": [
+        "label",
+        "lat",
+        "lon"
+      ],
+      "title": "GeocodeHit",
+      "type": "object"
+    }
+  },
+  "description": "Places matching an address search, from OpenStreetMap.",
+  "properties": {
+    "query": {
+      "title": "Query",
+      "type": "string"
+    },
+    "hits": {
+      "items": {
+        "$ref": "#/$defs/GeocodeHit"
+      },
+      "title": "Hits",
+      "type": "array"
+    },
+    "attribution": {
+      "default": "\u00a9 OpenStreetMap contributors",
+      "title": "Attribution",
+      "type": "string"
+    }
+  },
+  "required": [
+    "query",
+    "hits"
+  ],
+  "title": "GeocodeResult",
+  "type": "object"
+}

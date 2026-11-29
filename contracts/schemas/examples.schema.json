@@ -1,0 +1,78 @@
+{
+  "$defs": {
+    "Example": {
+      "description": "A building with a known event that the demo offers to check.",
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "line": {
+          "title": "Line",
+          "type": "string"
+        },
+        "lat": {
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "title": "Lon",
+          "type": "number"
+        },
+        "building_id": {
+          "title": "Building Id",
+          "type": "string"
+        },
+        "claimed_date": {
+          "format": "date",
+          "title": "Claimed Date",
+          "type": "string"
+        },
+        "expected": {
+          "title": "Expected",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "cached": {
+          "title": "Cached",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "key",
+        "label",
+        "line",
+        "lat",
+        "lon",
+        "building_id",
+        "claimed_date",
+        "expected",
+        "source",
+        "cached"
+      ],
+      "title": "Example",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "examples": {
+      "items": {
+        "$ref": "#/$defs/Example"
+      },
+      "title": "Examples",
+      "type": "array"
+    }
+  },
+  "required": [
+    "examples"
+  ],
+  "title": "ExampleList",
+  "type": "object"
+}

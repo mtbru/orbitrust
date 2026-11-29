@@ -1,0 +1,6 @@
+HistGradientBoostingClassifier on ~30 handcrafted features (dNBR, CVA,
+VV/VH log-ratio stats, band diffs, pre/post σ⁰).
+From cassini-import/outputs/baseline_gbm_full.joblib.
+Train: UKR1 + UKR2; test: UKR6 Chernihiv (ROC-AUC 0.845, PR-AUC 0.787).
+Commit at import: f55bd40 (branch computer-vision).
+Not S1-only — features assume S2 bands as well.

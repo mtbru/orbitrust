@@ -1,0 +1,17 @@
+{
+  "jobs": [
+    {
+      "job_id": "job-example",
+      "kind": "claim",
+      "claim_id": "demo-0001",
+      "batch_id": null,
+      "state": "done",
+      "passes_done": 8,
+      "passes_total": 8,
+      "message": "done",
+      "error": null,
+      "created_utc": "2026-11-28T09:00:00Z",
+      "updated_utc": "2026-11-28T09:00:20Z"
+    }
+  ]
+}

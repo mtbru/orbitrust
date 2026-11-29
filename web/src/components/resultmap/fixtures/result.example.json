@@ -1,0 +1,1088 @@
+{
+ "claim_id": "demo-kharkiv-epicentr-1",
+ "record_id": "r-8ae7f3043814",
+ "label": "Epicentr K hypermarket, Heroiv Pratsi St (now Neskorenykh St), Kharkiv",
+ "engine": {
+  "version": "0.1.0",
+  "commit": "91a7b3b"
+ },
+ "method": {
+  "scorer": "departure",
+  "parameters": {
+   "normal_start_days": -180,
+   "normal_end_days": -30,
+   "test_start_days": -30,
+   "test_end_days": 45,
+   "chip_side_m": 3000,
+   "pixel_m": 10,
+   "cell_pixels": 3,
+   "min_valid_share": 0.99,
+   "pass_quality": 0.0,
+   "leave_out_flagged": 0.0,
+   "rfi_margin_s": 3.0,
+   "swath_margin": 0.05,
+   "min_normal_passes": 8,
+   "spread_floor_db": 0.3,
+   "footprint_buffer_m": 20,
+   "min_building_cells": 6,
+   "top_share": 0.25,
+   "patches": 300,
+   "min_patches": 100,
+   "built_up_share": 0.8,
+   "rank_changed": 0.99,
+   "rank_clean": 0.9,
+   "rank_lasting": 0.95,
+   "lasting_within_passes": 2,
+   "area_wide_share": 0.3,
+   "normal_shift_check": 1.0,
+   "claim_timezone": "Europe/Kyiv",
+   "claim_tolerance_hours": 48,
+   "min_footprint_m2": 2000,
+   "not_detectable_passes": 3,
+   "not_detectable_tracks": 2,
+   "min_event_age_days": 30,
+   "request_timeout_s": 60,
+   "request_retries": 4,
+   "context_radius_km": 2.0,
+   "context_days_before": 3,
+   "context_days_after": 3,
+   "max_buildings_per_area": 500,
+   "max_geocode_hits": 5,
+   "default_scorer": "departure"
+  }
+ },
+ "building": {
+  "id": "drawn-demo-kharkiv-epicentr-1",
+  "area_m2": 11198.9,
+  "cells": 25,
+  "footprint": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      36.334125,
+      50.028638
+     ],
+     [
+      36.333995,
+      50.028455
+     ],
+     [
+      36.333437,
+      50.028442
+     ],
+     [
+      36.333452,
+      50.028173
+     ],
+     [
+      36.333597,
+      50.028086
+     ],
+     [
+      36.333806,
+      50.028091
+     ],
+     [
+      36.333881,
+      50.028003
+     ],
+     [
+      36.33409,
+      50.028007
+     ],
+     [
+      36.334164,
+      50.027919
+     ],
+     [
+      36.334374,
+      50.027924
+     ],
+     [
+      36.334737,
+      50.027663
+     ],
+     [
+      36.33544,
+      50.027589
+     ],
+     [
+      36.335427,
+      50.027813
+     ],
+     [
+      36.335699,
+      50.027954
+     ],
+     [
+      36.335689,
+      50.028134
+     ],
+     [
+      36.335255,
+      50.028394
+     ],
+     [
+      36.335046,
+      50.028389
+     ],
+     [
+      36.334683,
+      50.028651
+     ],
+     [
+      36.334125,
+      50.028638
+     ]
+    ]
+   ]
+  },
+  "centroid": {
+   "lat": 50.028112500000006,
+   "lon": 36.33462151388889
+  },
+  "tags": {}
+ },
+ "chip": {
+  "centre": {
+   "lat": 50.028112500000006,
+   "lon": 36.33462151388889
+  },
+  "bounds": [
+   36.3127715897194,
+   50.0139667500159,
+   36.35610348792292,
+   50.04188119680742
+  ],
+  "epsg": 32637,
+  "size_px": 300,
+  "pixel_m": 10.0
+ },
+ "claimed": {
+  "claimed_date": "2024-05-25",
+  "from_utc": "2024-05-22T21:00:00Z",
+  "to_utc": "2024-05-27T21:00:00Z"
+ },
+ "passes": [
+  {
+   "time_utc": "2023-12-01T15:29:36.541079Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 5.4433,
+   "rank": 0.8933,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 3.8747,
+    "p90": 5.6333,
+    "p99": 7.6625
+   },
+   "cells_changed": 0.32,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20231201T152936_20231201T153001_051463_063613_D779_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2023-12-08T15:21:24.531268Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 4.4101,
+   "rank": 0.94,
+   "own": 0.9167,
+   "neighbours": {
+    "p50": 3.1368,
+    "p90": 4.1176,
+    "p99": 5.2468
+   },
+   "cells_changed": 0.2,
+   "state": "unclear",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20231208T152124_20231208T152149_051565_06399E_9609_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2023-12-13T15:29:36.240731Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.453,
+   "rank": 0.6067,
+   "own": 0.6667,
+   "neighbours": {
+    "p50": 3.2876,
+    "p90": 4.3201,
+    "p99": 5.2717
+   },
+   "cells_changed": 0.08,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20231213T152936_20231213T153001_051638_063C3F_7217_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2023-12-20T15:21:23.311844Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.1297,
+   "rank": 0.46,
+   "own": 0.4583,
+   "neighbours": {
+    "p50": 3.1618,
+    "p90": 4.2361,
+    "p99": 5.3573
+   },
+   "cells_changed": 0.08,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20231220T152123_20231220T152148_051740_063FBB_225D_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2023-12-25T15:29:35.272443Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.2534,
+   "rank": 0.84,
+   "own": 0.5417,
+   "neighbours": {
+    "p50": 2.5676,
+    "p90": 3.6694,
+    "p99": 5.6428
+   },
+   "cells_changed": 0.08,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20231225T152935_20231225T153000_051813_064243_8C01_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-01-01T15:21:22.777167Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.2336,
+   "rank": 0.92,
+   "own": 0.5,
+   "neighbours": {
+    "p50": 2.5756,
+    "p90": 3.1616,
+    "p99": 3.8757
+   },
+   "cells_changed": 0.12,
+   "state": "unclear",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240101T152122_20240101T152147_051915_0645B8_40FF_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-01-06T15:29:34.876515Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.5944,
+   "rank": 0.2233,
+   "own": 0.4167,
+   "neighbours": {
+    "p50": 3.0207,
+    "p90": 4.1985,
+    "p99": 4.9696
+   },
+   "cells_changed": 0.08,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240106T152934_20240106T152959_051988_064840_2A8C_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-01-13T15:21:22.460760Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 5.264,
+   "rank": 0.9067,
+   "own": 0.9583,
+   "neighbours": {
+    "p50": 3.8765,
+    "p90": 5.2201,
+    "p99": 6.2449
+   },
+   "cells_changed": 0.32,
+   "state": "unclear",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240113T152122_20240113T152147_052090_064BB5_F325_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-01-18T15:29:34.110516Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.5229,
+   "rank": 0.6533,
+   "own": 0.7083,
+   "neighbours": {
+    "p50": 3.0966,
+    "p90": 4.5756,
+    "p99": 5.3633
+   },
+   "cells_changed": 0.24,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240118T152934_20240118T152959_052163_064E30_82DA_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-01-25T15:21:22.166658Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 4.0118,
+   "rank": 0.6867,
+   "own": 0.7917,
+   "neighbours": {
+    "p50": 3.5352,
+    "p90": 4.905,
+    "p99": 6.2838
+   },
+   "cells_changed": 0.36,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240125T152122_20240125T152147_052265_065192_6E4A_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-01-30T15:29:33.920769Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.1742,
+   "rank": 0.3,
+   "own": 0.25,
+   "neighbours": {
+    "p50": 2.3734,
+    "p90": 3.0406,
+    "p99": 3.462
+   },
+   "cells_changed": 0.08,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240130T152933_20240130T152958_052338_06541D_B87E_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-02-06T15:21:21.710236Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.3036,
+   "rank": 0.34,
+   "own": 0.2917,
+   "neighbours": {
+    "p50": 2.5283,
+    "p90": 3.3161,
+    "p99": 4.1755
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240206T152121_20240206T152146_052440_065782_7252_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-02-11T15:29:33.500152Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 4.3619,
+   "rank": 0.9233,
+   "own": 0.875,
+   "neighbours": {
+    "p50": 3.2406,
+    "p90": 4.1919,
+    "p99": 5.6756
+   },
+   "cells_changed": 0.32,
+   "state": "unclear",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240211T152933_20240211T152958_052513_065A01_9D88_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-02-18T15:21:21.656661Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 4.1179,
+   "rank": 0.9333,
+   "own": 0.8333,
+   "neighbours": {
+    "p50": 2.9201,
+    "p90": 3.8689,
+    "p99": 5.2655
+   },
+   "cells_changed": 0.2,
+   "state": "unclear",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240218T152121_20240218T152146_052615_065D68_AE4E_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-02-23T15:29:33.409068Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.3534,
+   "rank": 0.8767,
+   "own": 0.625,
+   "neighbours": {
+    "p50": 2.5372,
+    "p90": 3.4167,
+    "p99": 3.9986
+   },
+   "cells_changed": 0.12,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240223T152933_20240223T152958_052688_065FF4_19E3_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-03-01T15:21:21.709792Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.0591,
+   "rank": 0.11,
+   "own": 0.2083,
+   "neighbours": {
+    "p50": 2.5695,
+    "p90": 3.3819,
+    "p99": 4.4366
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240301T152121_20240301T152146_052790_066362_54B8_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-03-06T15:29:33.511882Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 1.7285,
+   "rank": 0.0767,
+   "own": 0.125,
+   "neighbours": {
+    "p50": 2.3681,
+    "p90": 3.1436,
+    "p99": 3.7993
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240306T152933_20240306T152958_052863_0665E8_FA26_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-03-13T15:21:21.758394Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.9797,
+   "rank": 0.99,
+   "own": 0.75,
+   "neighbours": {
+    "p50": 2.5168,
+    "p90": 3.2177,
+    "p99": 3.9599
+   },
+   "cells_changed": 0.12,
+   "state": "changed",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240313T152121_20240313T152146_052965_066956_8FA8_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-03-18T15:29:33.872586Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 1.4141,
+   "rank": 0.0033,
+   "own": 0.0,
+   "neighbours": {
+    "p50": 2.161,
+    "p90": 2.84,
+    "p99": 3.4122
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240318T152933_20240318T152958_053038_066C1F_938F_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-03-25T15:21:21.853677Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.2871,
+   "rank": 0.8233,
+   "own": 0.5833,
+   "neighbours": {
+    "p50": 2.7119,
+    "p90": 3.5824,
+    "p99": 6.0364
+   },
+   "cells_changed": 0.2,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240325T152121_20240325T152146_053140_066FFD_E926_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-03-30T15:29:34.309515Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 1.5616,
+   "rank": 0.01,
+   "own": 0.0833,
+   "neighbours": {
+    "p50": 2.3021,
+    "p90": 2.802,
+    "p99": 3.9208
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240330T152934_20240330T152959_053213_0672C5_ABD3_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-04-06T15:21:22.538043Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.5409,
+   "rank": 0.56,
+   "own": 0.375,
+   "neighbours": {
+    "p50": 2.4564,
+    "p90": 3.2532,
+    "p99": 4.3385
+   },
+   "cells_changed": 0.12,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240406T152122_20240406T152147_053315_0676AC_D07D_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-04-11T15:29:33.267830Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 1.4625,
+   "rank": 0.0,
+   "own": 0.0417,
+   "neighbours": {
+    "p50": 2.4068,
+    "p90": 3.1092,
+    "p99": 4.13
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240411T152933_20240411T152958_053388_0679A6_F5E7_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-04-18T15:21:22.909557Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.0367,
+   "rank": 0.12,
+   "own": 0.1667,
+   "neighbours": {
+    "p50": 2.6681,
+    "p90": 3.3405,
+    "p99": 5.7233
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240418T152122_20240418T152147_053490_067DA1_E3D7_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-04-23T15:29:34.427822Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "normal",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.4131,
+   "rank": 0.4267,
+   "own": 0.3333,
+   "neighbours": {
+    "p50": 2.5215,
+    "p90": 3.2806,
+    "p99": 3.8757
+   },
+   "cells_changed": 0.04,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240423T152934_20240423T152959_053563_068088_54EB_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-04-30T15:21:23.157210Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.5476,
+   "rank": 0.49,
+   "own": 0.4,
+   "neighbours": {
+    "p50": 2.5617,
+    "p90": 3.3655,
+    "p99": 4.2344
+   },
+   "cells_changed": 0.04,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240430T152123_20240430T152148_053665_06847B_9F8A_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-05-05T15:29:35.184804Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 1.7126,
+   "rank": 0.0533,
+   "own": 0.12,
+   "neighbours": {
+    "p50": 2.5297,
+    "p90": 3.3653,
+    "p99": 4.2888
+   },
+   "cells_changed": 0.0,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240505T152935_20240505T153000_053738_06876F_0380_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-05-12T15:21:23.092114Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.1298,
+   "rank": 0.1133,
+   "own": 0.24,
+   "neighbours": {
+    "p50": 2.802,
+    "p90": 3.6038,
+    "p99": 4.1581
+   },
+   "cells_changed": 0.04,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240512T152123_20240512T152148_053840_068B13_DB64_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-05-17T15:29:35.165611Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 3.0006,
+   "rank": 0.78,
+   "own": 0.44,
+   "neighbours": {
+    "p50": 2.5152,
+    "p90": 3.3734,
+    "p99": 4.1347
+   },
+   "cells_changed": 0.12,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240517T152935_20240517T153000_053913_068D93_E579_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-05-24T15:21:23.038331Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 2.5876,
+   "rank": 0.2733,
+   "own": 0.4,
+   "neighbours": {
+    "p50": 2.7918,
+    "p90": 3.4915,
+    "p99": 4.5743
+   },
+   "cells_changed": 0.04,
+   "state": "clean",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240524T152123_20240524T152148_054015_069114_40F4_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-05-29T15:29:34.766946Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 7.0252,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 2.4678,
+    "p90": 3.2118,
+    "p99": 3.9462
+   },
+   "cells_changed": 0.28,
+   "state": "changed",
+   "lasting": true,
+   "product": "S1A_IW_GRDH_1SDV_20240529T152934_20240529T152959_054088_0693A9_F5F5_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-06-05T15:21:22.468887Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 12.1991,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 2.8039,
+    "p90": 3.4335,
+    "p99": 4.4308
+   },
+   "cells_changed": 0.48,
+   "state": "changed",
+   "lasting": true,
+   "product": "S1A_IW_GRDH_1SDV_20240605T152122_20240605T152147_054190_06971E_F8BB_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-06-10T15:29:34.177244Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 7.0624,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 2.5488,
+    "p90": 3.2524,
+    "p99": 3.9691
+   },
+   "cells_changed": 0.32,
+   "state": "changed",
+   "lasting": true,
+   "product": "S1A_IW_GRDH_1SDV_20240610T152934_20240610T152959_054263_0699B4_ACD0_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-06-17T15:21:22.123803Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 11.4148,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 3.0086,
+    "p90": 3.9445,
+    "p99": 4.6418
+   },
+   "cells_changed": 0.56,
+   "state": "changed",
+   "lasting": true,
+   "product": "S1A_IW_GRDH_1SDV_20240617T152122_20240617T152147_054365_069D2A_A62D_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-06-22T15:29:33.767127Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 7.5959,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 2.5377,
+    "p90": 3.3047,
+    "p99": 3.8551
+   },
+   "cells_changed": 0.32,
+   "state": "changed",
+   "lasting": true,
+   "product": "S1A_IW_GRDH_1SDV_20240622T152933_20240622T152958_054438_069FBE_39D6_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-06-29T15:21:21.365497Z",
+   "platform": "S1A",
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 10.2471,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 2.8371,
+    "p90": 3.6216,
+    "p99": 4.3988
+   },
+   "cells_changed": 0.56,
+   "state": "changed",
+   "lasting": true,
+   "product": "S1A_IW_GRDH_1SDV_20240629T152121_20240629T152146_054540_06A33E_5D87_COG.SAFE",
+   "quality": []
+  },
+  {
+   "time_utc": "2024-07-04T15:29:33.062050Z",
+   "platform": "S1A",
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "period": "test",
+   "valid": true,
+   "thin": false,
+   "area_wide": false,
+   "score": 7.2683,
+   "rank": 1.0,
+   "own": 1.0,
+   "neighbours": {
+    "p50": 2.6064,
+    "p90": 3.4566,
+    "p99": 4.1643
+   },
+   "cells_changed": 0.32,
+   "state": "changed",
+   "lasting": false,
+   "product": "S1A_IW_GRDH_1SDV_20240704T152933_20240704T152958_054613_06A5D9_57F2_COG.SAFE",
+   "quality": []
+  }
+ ],
+ "tracks": [
+  {
+   "rel_orbit": 43,
+   "direction": "ascending",
+   "platforms": [
+    "S1A"
+   ],
+   "passes": 18,
+   "sees_change": true,
+   "last_clean_utc": "2024-05-24T15:21:23.038331Z",
+   "first_changed_utc": "2024-06-05T15:21:22.468887Z",
+   "hours": 288.0
+  },
+  {
+   "rel_orbit": 116,
+   "direction": "ascending",
+   "platforms": [
+    "S1A"
+   ],
+   "passes": 19,
+   "sees_change": true,
+   "last_clean_utc": "2024-05-17T15:29:35.165611Z",
+   "first_changed_utc": "2024-05-29T15:29:34.766946Z",
+   "hours": 288.0
+  }
+ ],
+ "brackets": {
+  "all_track": {
+   "from_utc": "2024-05-24T15:21:23.038331Z",
+   "to_utc": "2024-05-29T15:29:34.766946Z",
+   "hours": 120.1,
+   "rel_orbit": null
+  },
+  "same_track": {
+   "from_utc": "2024-05-24T15:21:23.038331Z",
+   "to_utc": "2024-06-05T15:21:22.468887Z",
+   "hours": 288.0,
+   "rel_orbit": 43
+  },
+  "tracks_disagree": false
+ },
+ "verdict": "supported",
+ "verdict_text": "A lasting change appears between 24 May 2024 15:21 UTC and 29 May 2024 15:29 UTC. This is consistent with the stated date.",
+ "reasons": [],
+ "limits": [
+  "The record shows when a lasting change appeared in Sentinel-1 radar images. It does not show the cause, the cost, or who owns the building.",
+  "Buildings below about 2,000 m² are too small for 10 m radar pixels; for them the result is always inconclusive.",
+  "A missed detection says nothing about whether damage occurred.",
+  "The record supports photos, witness statements and official acts; it does not replace them."
+ ],
+ "warnings": [],
+ "patches": {
+  "count": 300,
+  "seed": 14256979104612748144
+ },
+ "images": [],
+ "optical": [],
+ "record": {
+  "record_id": "r-8ae7f3043814",
+  "issued_utc": "2026-11-28T19:21:25.126320Z",
+  "signed": false,
+  "timestamped": false,
+  "files": [],
+  "verify_url": null,
+  "qr_url": null
+ },
+ "group": null,
+ "created_utc": "2026-11-28T19:21:25.126320Z"
+}

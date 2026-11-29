@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "mock": true,
+  "scorers": [
+    "departure",
+    "log-ratio",
+    "cnn",
+    "embedding"
+  ],
+  "cached_passes": 0,
+  "results": 1,
+  "quota": {
+    "month": "2026-11",
+    "requests_used": 0,
+    "requests_limit": 10000,
+    "processing_units_used": 0.0,
+    "processing_units_limit": 10000.0
+  }
+}

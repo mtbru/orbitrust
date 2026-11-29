@@ -1,0 +1,202 @@
+{
+  "$defs": {
+    "CellPass": {
+      "properties": {
+        "time_utc": {
+          "format": "date-time",
+          "title": "Time Utc",
+          "type": "string"
+        },
+        "rel_orbit": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rel Orbit"
+        },
+        "state": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "State"
+        },
+        "values": {
+          "items": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "array"
+          },
+          "title": "Values",
+          "type": "array"
+        }
+      },
+      "required": [
+        "time_utc",
+        "values"
+      ],
+      "title": "CellPass",
+      "type": "object"
+    },
+    "CellWindow": {
+      "description": "A square of cells, square in UTM; corners are its outer edges.",
+      "properties": {
+        "rows": {
+          "title": "Rows",
+          "type": "integer"
+        },
+        "cols": {
+          "title": "Cols",
+          "type": "integer"
+        },
+        "epsg": {
+          "title": "Epsg",
+          "type": "integer"
+        },
+        "corners": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Pin"
+          },
+          "propertyNames": {
+            "enum": [
+              "NW",
+              "NE",
+              "SE",
+              "SW"
+            ]
+          },
+          "title": "Corners",
+          "type": "object"
+        }
+      },
+      "required": [
+        "rows",
+        "cols",
+        "epsg",
+        "corners"
+      ],
+      "title": "CellWindow",
+      "type": "object"
+    },
+    "Pin": {
+      "description": "A point on the map in EPSG:4326.",
+      "properties": {
+        "lat": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Lon",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lat",
+        "lon"
+      ],
+      "title": "Pin",
+      "type": "object"
+    }
+  },
+  "description": "The classical per-cell measure around the building on every pass\nof the test period, for the map. Not part of the signed record.",
+  "properties": {
+    "claim_id": {
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "measure": {
+      "title": "Measure",
+      "type": "string"
+    },
+    "unit": {
+      "title": "Unit",
+      "type": "string"
+    },
+    "threshold": {
+      "title": "Threshold",
+      "type": "number"
+    },
+    "cell_m": {
+      "title": "Cell M",
+      "type": "integer"
+    },
+    "window": {
+      "$ref": "#/$defs/CellWindow"
+    },
+    "mask": {
+      "items": {
+        "items": {
+          "type": "integer"
+        },
+        "type": "array"
+      },
+      "title": "Mask",
+      "type": "array"
+    },
+    "passes": {
+      "items": {
+        "$ref": "#/$defs/CellPass"
+      },
+      "title": "Passes",
+      "type": "array"
+    },
+    "changed_share": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Changed Share"
+    },
+    "probability": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Probability"
+    }
+  },
+  "required": [
+    "claim_id",
+    "measure",
+    "unit",
+    "threshold",
+    "cell_m",
+    "window",
+    "mask",
+    "passes"
+  ],
+  "title": "CellGrid",
+  "type": "object"
+}

@@ -1,0 +1,49 @@
+{
+  "description": "Check a stored record by id, or a manifest with its signature.",
+  "properties": {
+    "record_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Record Id"
+    },
+    "manifest": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Manifest"
+    },
+    "signature": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Signature"
+    },
+    "rerun": {
+      "default": false,
+      "title": "Rerun",
+      "type": "boolean"
+    }
+  },
+  "title": "VerifyRequest",
+  "type": "object"
+}

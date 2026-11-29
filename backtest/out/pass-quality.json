@@ -1,0 +1,220 @@
+[
+ {
+  "key": "kharkiv_epicentr",
+  "passes": 37,
+  "without_report": 0,
+  "flagged_near_building": 0,
+  "flagged_anywhere_in_slice": 30,
+  "flag_texts": [],
+  "normal_flagged": {
+   "n": 0,
+   "median": null,
+   "high": null
+  },
+  "normal_other": {
+   "n": 25,
+   "median": 0.607,
+   "high": 0.04
+  },
+  "with_all": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 120.1,
+   "same_track_h": 288.0,
+   "valid_passes": 37
+  },
+  "flagged_left_out": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 120.1,
+   "same_track_h": 288.0,
+   "valid_passes": 37
+  }
+ },
+ {
+  "key": "mukachevo_flex",
+  "passes": 125,
+  "without_report": 0,
+  "flagged_near_building": 22,
+  "flagged_anywhere_in_slice": 108,
+  "flag_texts": [
+   "interference detected, VH IW1",
+   "interference detected, VH IW3",
+   "interference detected, VV IW1",
+   "interference detected, VV IW2",
+   "interference detected, VV IW3"
+  ],
+  "normal_flagged": {
+   "n": 13,
+   "median": 0.227,
+   "high": 0.077
+  },
+  "normal_other": {
+   "n": 74,
+   "median": 0.467,
+   "high": 0.095
+  },
+  "with_all": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 35.8,
+   "same_track_h": 144.0,
+   "valid_passes": 125
+  },
+  "flagged_left_out": {
+   "verdict": "inconclusive",
+   "reasons": [
+    "change_before"
+   ],
+   "all_track_h": 35.8,
+   "same_track_h": 144.0,
+   "valid_passes": 103
+  }
+ },
+ {
+  "key": "mariupol_theatre",
+  "passes": 57,
+  "without_report": 8,
+  "flagged_near_building": 1,
+  "flagged_anywhere_in_slice": 11,
+  "flag_texts": [
+   "interference detected, VH IW2",
+   "interference detected, VV IW2"
+  ],
+  "normal_flagged": {
+   "n": 1,
+   "median": 0.583,
+   "high": 0.0
+  },
+  "normal_other": {
+   "n": 24,
+   "median": 0.418,
+   "high": 0.0
+  },
+  "with_all": {
+   "verdict": "not_detectable",
+   "reasons": [],
+   "all_track_h": null,
+   "same_track_h": null,
+   "valid_passes": 38
+  },
+  "flagged_left_out": {
+   "verdict": "not_detectable",
+   "reasons": [],
+   "all_track_h": null,
+   "same_track_h": null,
+   "valid_passes": 37
+  }
+ },
+ {
+  "key": "kremenchuk_amstor",
+  "passes": 54,
+  "without_report": 0,
+  "flagged_near_building": 6,
+  "flagged_anywhere_in_slice": 30,
+  "flag_texts": [
+   "interference detected, VH IW1",
+   "interference detected, VH IW2",
+   "interference detected, VH IW3",
+   "interference detected, VV IW1",
+   "interference detected, VV IW2/IW3",
+   "interference detected, VV IW3"
+  ],
+  "normal_flagged": {
+   "n": 4,
+   "median": 0.263,
+   "high": 0.0
+  },
+  "normal_other": {
+   "n": 32,
+   "median": 0.47,
+   "high": 0.031
+  },
+  "with_all": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 84.3,
+   "same_track_h": 288.0,
+   "valid_passes": 54
+  },
+  "flagged_left_out": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 204.4,
+   "same_track_h": 288.0,
+   "valid_passes": 48
+  }
+ },
+ {
+  "key": "kyiv_retroville",
+  "passes": 72,
+  "without_report": 14,
+  "flagged_near_building": 2,
+  "flagged_anywhere_in_slice": 16,
+  "flag_texts": [
+   "interference detected, VH IW3",
+   "interference detected, VV IW2",
+   "interference detected, VV IW3"
+  ],
+  "normal_flagged": {
+   "n": 1,
+   "median": 0.0,
+   "high": 0.0
+  },
+  "normal_other": {
+   "n": 36,
+   "median": 0.387,
+   "high": 0.222
+  },
+  "with_all": {
+   "verdict": "inconclusive",
+   "reasons": [
+    "change_before"
+   ],
+   "all_track_h": null,
+   "same_track_h": 288.0,
+   "valid_passes": 55
+  },
+  "flagged_left_out": {
+   "verdict": "inconclusive",
+   "reasons": [
+    "change_before"
+   ],
+   "all_track_h": 167.9,
+   "same_track_h": 288.0,
+   "valid_passes": 54
+  }
+ },
+ {
+  "key": "fontanka_riviera",
+  "passes": 70,
+  "without_report": 0,
+  "flagged_near_building": 0,
+  "flagged_anywhere_in_slice": 10,
+  "flag_texts": [],
+  "normal_flagged": {
+   "n": 0,
+   "median": null,
+   "high": null
+  },
+  "normal_other": {
+   "n": 35,
+   "median": 0.49,
+   "high": 0.057
+  },
+  "with_all": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 167.9,
+   "same_track_h": 288.0,
+   "valid_passes": 51
+  },
+  "flagged_left_out": {
+   "verdict": "supported",
+   "reasons": [],
+   "all_track_h": 167.9,
+   "same_track_h": 288.0,
+   "valid_passes": 51
+  }
+ }
+]

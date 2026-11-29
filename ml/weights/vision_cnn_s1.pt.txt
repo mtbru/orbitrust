@@ -1,0 +1,7 @@
+Siamese CNN, S1-only (VV, VH), 32×32 windows @ 10 m, in_ch=2 per branch.
+Trained by ml/vision/train_s1.py from ml/vision/data/processed/chips.zarr
+(S1 channels at indices 7,8,16,17 of the 18-ch zarr).
+Split: train UKR1+UKR2 (11,176 chips, 4,209 pos); test UKR6 Chernihiv (1,095 chips, 365 pos).
+Best test ROC-AUC: 0.737 (vs 0.845 for the 18-ch S1+S2 model).
+Normalization: ml/weights/vision_cnn_s1_norm.npz (shared pre/post, 2-channel).
+Commit at training: f55bd40 (branch computer-vision). Training time: 163 s on M1 mps.

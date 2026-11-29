@@ -1,0 +1,254 @@
+/* The map after a check (design specs "map-damage" and "map-modes"). Everything is scoped under .rmap. */
+.rmap {
+  --rmap-ink: var(--ink, #17212b);
+  --rmap-muted: var(--muted, #57626e);
+  --rmap-rule: var(--rule, #d4dae0);
+  --rmap-rule-strong: var(--rule-strong, #b9c1c9);
+  --rmap-accent: var(--accent, #1d4e6e);
+  --rmap-accent-wash: var(--accent-wash, #e2ebf1);
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: #e9ecee;
+  color: var(--rmap-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.rmap__map {
+  position: absolute;
+  inset: 0;
+  background: #e9ecee;
+  font: inherit;
+}
+
+/* while a Sentinel-2 picture is shown the street tiles are not drawn: a dark ground beside it */
+.rmap--picture,
+.rmap--picture .rmap__map {
+  background: #23272b;
+}
+
+/* the ground muted like on the New claim page; tiles only, never the pictures or the cells */
+.rmap .leaflet-tile-pane {
+  filter: saturate(0.32) contrast(0.94) brightness(1.03);
+}
+
+/* cards */
+.rmap-card {
+  background: #fff;
+  border: 1px solid var(--rmap-rule-strong);
+  border-radius: 4px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--rmap-ink);
+}
+
+.rmap-muted {
+  color: var(--rmap-muted);
+}
+
+.rmap p {
+  margin: 0;
+}
+
+.rmap-legend,
+.rmap-views {
+  position: absolute;
+  z-index: 1000;
+}
+
+/* the change layer's legend, bottom left */
+.rmap-legend {
+  left: 14px;
+  bottom: 14px;
+  max-width: 21.5rem;
+  padding: 0.6rem 0.8rem 0.65rem;
+}
+
+.rmap-legend__head {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.rmap-legend p + p,
+.rmap-legend .rmap-scale + p {
+  margin-top: 0.25rem;
+}
+
+.rmap--compact .rmap-legend {
+  max-width: 17rem;
+  padding: 0.45rem 0.65rem 0.5rem;
+}
+
+/* the change picture's legend: the colour bar alone, "little" and "much" under its ends, drawn on the map without a
+   card; a light outline on the bar and a dark halo on the words keep both readable over the picture and the dark ground */
+.rmap .rmap-legend--bar,
+.rmap--compact .rmap-legend--bar {
+  width: 11.5rem;
+  padding: 0;
+  pointer-events: none;
+}
+
+.rmap-heat {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #fff;
+  text-shadow:
+    0 0 2px rgb(0 0 0 / 0.9),
+    0 0 4px rgb(0 0 0 / 0.7),
+    0 1px 1px rgb(0 0 0 / 0.8);
+}
+
+.rmap-heat i {
+  grid-column: 1 / -1;
+  height: 10px;
+  margin-bottom: 3px;
+  border: 1px solid rgb(255 255 255 / 0.9);
+  border-radius: 2px;
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.45),
+    0 1px 3px rgb(0 0 0 / 0.5);
+}
+
+.rmap-scale {
+  display: flex;
+  margin: 0.4rem 0 0.15rem;
+}
+
+.rmap-scale > div {
+  flex: 1 0 auto;
+  white-space: nowrap;
+  padding-right: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--rmap-muted);
+}
+
+.rmap-scale i {
+  display: block;
+  height: 12px;
+  margin-bottom: 2px;
+}
+
+/* the view card, top right: one row per view */
+.rmap-views {
+  top: 14px;
+  right: 14px;
+  width: 16.5rem;
+  padding: 6px;
+}
+
+.rmap .rmap-views__head {
+  margin: 4px 6px 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--rmap-muted);
+}
+
+.rmap-view {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  padding: 5px 6px;
+  border: 0;
+  border-radius: 3px;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.rmap-view:hover:not(:disabled, [aria-pressed='true']) {
+  background: #f3f5f7;
+}
+
+.rmap-view[aria-pressed='true'] {
+  background: var(--rmap-accent-wash);
+}
+
+.rmap-view[aria-pressed='true'] .rmap-view__name {
+  font-weight: 600;
+}
+
+.rmap-view:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.rmap-view__pic {
+  display: block;
+  height: 40px;
+  box-sizing: border-box;
+  border: 1px solid var(--rmap-rule-strong);
+  border-radius: 2px;
+  background: #23272b center / cover no-repeat;
+}
+
+.rmap-view[aria-pressed='true'] .rmap-view__pic {
+  outline: 2px solid var(--rmap-accent);
+  outline-offset: 1px;
+}
+
+.rmap-view__name {
+  display: block;
+}
+
+.rmap-view small {
+  display: block;
+  color: var(--rmap-muted);
+  font-size: 0.76rem;
+  line-height: 1.25;
+}
+
+/* a low map (1280 x 720): the short card */
+.rmap--compact .rmap-views {
+  width: 15rem;
+  padding: 4px;
+}
+
+.rmap--compact .rmap-view {
+  grid-template-columns: 46px 1fr;
+  padding: 3px 6px;
+}
+
+.rmap--compact .rmap-view__pic {
+  height: 30px;
+}
+
+.rmap button:focus-visible {
+  outline: 2px solid var(--rmap-accent);
+  outline-offset: -2px;
+}
+
+/* Leaflet's own controls in the page's type */
+.rmap .leaflet-control-zoom.leaflet-bar {
+  margin: 0 12px 30px 0;
+  border: 1px solid var(--rmap-rule-strong);
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.rmap .leaflet-control-zoom a {
+  width: 32px;
+  height: 32px;
+  line-height: 32px;
+  color: var(--rmap-ink);
+  font-family: inherit;
+}
+
+.rmap .leaflet-control-attribution {
+  font-family: inherit;
+  font-size: 11px;
+  color: var(--rmap-muted);
+  background: rgb(255 255 255 / 0.85);
+}

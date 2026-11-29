@@ -1,0 +1,762 @@
+{
+ "note": "Made-up claims for the demo; buildings and dates are public cases.",
+ "claims": [
+  {
+   "claim_id": "demo-kharkiv-epicentr-1",
+   "label": "Epicentr K hypermarket, Heroiv Pratsi St (now Neskorenykh St), Kharkiv",
+   "claimed_date": "2024-05-25",
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       36.334125,
+       50.028638
+      ],
+      [
+       36.333995,
+       50.028455
+      ],
+      [
+       36.333437,
+       50.028442
+      ],
+      [
+       36.333452,
+       50.028173
+      ],
+      [
+       36.333597,
+       50.028086
+      ],
+      [
+       36.333806,
+       50.028091
+      ],
+      [
+       36.333881,
+       50.028003
+      ],
+      [
+       36.33409,
+       50.028007
+      ],
+      [
+       36.334164,
+       50.027919
+      ],
+      [
+       36.334374,
+       50.027924
+      ],
+      [
+       36.334737,
+       50.027663
+      ],
+      [
+       36.33544,
+       50.027589
+      ],
+      [
+       36.335427,
+       50.027813
+      ],
+      [
+       36.335699,
+       50.027954
+      ],
+      [
+       36.335689,
+       50.028134
+      ],
+      [
+       36.335255,
+       50.028394
+      ],
+      [
+       36.335046,
+       50.028389
+      ],
+      [
+       36.334683,
+       50.028651
+      ],
+      [
+       36.334125,
+       50.028638
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "claim_id": "demo-kharkiv-epicentr-2",
+   "label": "Epicentr K hypermarket, Heroiv Pratsi St (now Neskorenykh St), Kharkiv (wrong date on purpose)",
+   "claimed_date": "2024-06-10",
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       36.334125,
+       50.028638
+      ],
+      [
+       36.333995,
+       50.028455
+      ],
+      [
+       36.333437,
+       50.028442
+      ],
+      [
+       36.333452,
+       50.028173
+      ],
+      [
+       36.333597,
+       50.028086
+      ],
+      [
+       36.333806,
+       50.028091
+      ],
+      [
+       36.333881,
+       50.028003
+      ],
+      [
+       36.33409,
+       50.028007
+      ],
+      [
+       36.334164,
+       50.027919
+      ],
+      [
+       36.334374,
+       50.027924
+      ],
+      [
+       36.334737,
+       50.027663
+      ],
+      [
+       36.33544,
+       50.027589
+      ],
+      [
+       36.335427,
+       50.027813
+      ],
+      [
+       36.335699,
+       50.027954
+      ],
+      [
+       36.335689,
+       50.028134
+      ],
+      [
+       36.335255,
+       50.028394
+      ],
+      [
+       36.335046,
+       50.028389
+      ],
+      [
+       36.334683,
+       50.028651
+      ],
+      [
+       36.334125,
+       50.028638
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "claim_id": "demo-mukachevo-flex-1",
+   "label": "Flex electronics plant, Mukachevo (main building)",
+   "claimed_date": "2025-08-21",
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       22.702886,
+       48.4147499
+      ],
+      [
+       22.7046523,
+       48.4143928
+      ],
+      [
+       22.7044904,
+       48.4140399
+      ],
+      [
+       22.7045159,
+       48.4140347
+      ],
+      [
+       22.7040501,
+       48.4130196
+      ],
+      [
+       22.702677,
+       48.4132972
+      ],
+      [
+       22.7025494,
+       48.4130182
+      ],
+      [
+       22.7038537,
+       48.4127551
+      ],
+      [
+       22.7032868,
+       48.4115163
+      ],
+      [
+       22.7034597,
+       48.4114815
+      ],
+      [
+       22.7032402,
+       48.4110017
+      ],
+      [
+       22.7024733,
+       48.4111564
+      ],
+      [
+       22.7023653,
+       48.4109203
+      ],
+      [
+       22.701432,
+       48.4111085
+      ],
+      [
+       22.7018282,
+       48.4119743
+      ],
+      [
+       22.7019522,
+       48.4119493
+      ],
+      [
+       22.702578,
+       48.4133172
+      ],
+      [
+       22.7022582,
+       48.4133818
+      ],
+      [
+       22.7025818,
+       48.414087
+      ],
+      [
+       22.702668,
+       48.4140696
+      ],
+      [
+       22.7028171,
+       48.4143946
+      ],
+      [
+       22.702731,
+       48.414412
+      ],
+      [
+       22.702886,
+       48.4147499
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "claim_id": "demo-mariupol-theatre-1",
+   "label": "Drama Theatre, Mariupol",
+   "claimed_date": "2022-03-16",
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       37.5480621,
+       47.0960032
+      ],
+      [
+       37.5480843,
+       47.0960533
+      ],
+      [
+       37.5481871,
+       47.0962841
+      ],
+      [
+       37.5485055,
+       47.0962184
+      ],
+      [
+       37.5486264,
+       47.0961935
+      ],
+      [
+       37.5486436,
+       47.096232
+      ],
+      [
+       37.5491443,
+       47.0961287
+      ],
+      [
+       37.5491318,
+       47.0961007
+      ],
+      [
+       37.5489992,
+       47.0958026
+      ],
+      [
+       37.5489853,
+       47.0957714
+      ],
+      [
+       37.5484845,
+       47.0958747
+      ],
+      [
+       37.5485014,
+       47.0959126
+      ],
+      [
+       37.5480621,
+       47.0960032
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "claim_id": "demo-kremenchuk-amstor-1",
+   "label": "Amstor shopping centre, Kremenchuk",
+   "claimed_date": "2022-06-27",
+   "footprint": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       33.4238077,
+       49.0700275
+      ],
+      [
+       33.4244979,
+       49.0707916
+      ],
+      [
+       33.4249939,
+       49.0705993
+      ],
+      [
+       33.4249475,
+       49.070548
+      ],
+      [
+       33.4259359,
+       49.0701648
+      ],
+      [
+       33.4254012,
+       49.0695729
+      ],
+      [
+       33.425292,
+       49.069452
+      ],
+      [
+       33.4238077,
+       49.0700275
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "claim_id": "demo-kharkiv-gagarina-352",
+   "label": "Epicentr K, Gagarina 352, Kharkiv (store not hit)",
+   "pin": {
+    "lat": 49.909302,
+    "lon": 36.27489
+   },
+   "claimed_date": "2024-05-25"
+  },
+  {
+   "claim_id": "demo-irpin-01-1",
+   "label": "Irpin building 1 (made-up claim)",
+   "pin": {
+    "lat": 50.536901,
+    "lon": 30.237693
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-02-1",
+   "label": "Irpin building 2, flat 1 (made-up claim)",
+   "pin": {
+    "lat": 50.533551,
+    "lon": 30.247629
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-02-2",
+   "label": "Irpin building 2, flat 2 (made-up claim)",
+   "pin": {
+    "lat": 50.533551,
+    "lon": 30.247629
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-02-3",
+   "label": "Irpin building 2, flat 3 (made-up claim)",
+   "pin": {
+    "lat": 50.533551,
+    "lon": 30.247629
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-02-4",
+   "label": "Irpin building 2, flat 4 (made-up claim)",
+   "pin": {
+    "lat": 50.533551,
+    "lon": 30.247629
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-02-5",
+   "label": "Irpin building 2, flat 5 (made-up claim)",
+   "pin": {
+    "lat": 50.533551,
+    "lon": 30.247629
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-03-1",
+   "label": "Irpin building 3 (made-up claim)",
+   "pin": {
+    "lat": 50.536757,
+    "lon": 30.260701
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-04-1",
+   "label": "Irpin building 4 (made-up claim)",
+   "pin": {
+    "lat": 50.53698,
+    "lon": 30.235781
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-05-1",
+   "label": "Irpin building 5 (made-up claim)",
+   "pin": {
+    "lat": 50.528524,
+    "lon": 30.24077
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-06-1",
+   "label": "Irpin building 6 (made-up claim)",
+   "pin": {
+    "lat": 50.534558,
+    "lon": 30.260735
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-07-1",
+   "label": "Irpin building 7 (made-up claim)",
+   "pin": {
+    "lat": 50.520294,
+    "lon": 30.2458
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-08-1",
+   "label": "Irpin building 8 (made-up claim)",
+   "pin": {
+    "lat": 50.531538,
+    "lon": 30.249235
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-09-1",
+   "label": "Irpin building 9 (made-up claim)",
+   "pin": {
+    "lat": 50.535414,
+    "lon": 30.248532
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-10-1",
+   "label": "Irpin building 10 (made-up claim)",
+   "pin": {
+    "lat": 50.535145,
+    "lon": 30.247914
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-11-1",
+   "label": "Irpin building 11 (made-up claim)",
+   "pin": {
+    "lat": 50.535814,
+    "lon": 30.246059
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-12-1",
+   "label": "Irpin building 12 (made-up claim)",
+   "pin": {
+    "lat": 50.535302,
+    "lon": 30.261573
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-13-1",
+   "label": "Irpin building 13 (made-up claim)",
+   "pin": {
+    "lat": 50.535473,
+    "lon": 30.247423
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-14-1",
+   "label": "Irpin building 14 (made-up claim)",
+   "pin": {
+    "lat": 50.529196,
+    "lon": 30.23622
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-15-1",
+   "label": "Irpin building 15 (made-up claim)",
+   "pin": {
+    "lat": 50.520662,
+    "lon": 30.244353
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-16-1",
+   "label": "Irpin building 16 (made-up claim)",
+   "pin": {
+    "lat": 50.523157,
+    "lon": 30.248929
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-17-1",
+   "label": "Irpin building 17 (made-up claim)",
+   "pin": {
+    "lat": 50.528389,
+    "lon": 30.236494
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-18-1",
+   "label": "Irpin building 18 (made-up claim)",
+   "pin": {
+    "lat": 50.522438,
+    "lon": 30.249089
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-19-1",
+   "label": "Irpin building 19 (made-up claim)",
+   "pin": {
+    "lat": 50.519052,
+    "lon": 30.238568
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-20-1",
+   "label": "Irpin building 20 (made-up claim)",
+   "pin": {
+    "lat": 50.531236,
+    "lon": 30.244089
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-21-1",
+   "label": "Irpin building 21 (made-up claim)",
+   "pin": {
+    "lat": 50.528697,
+    "lon": 30.26345
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-22-1",
+   "label": "Irpin building 22 (made-up claim)",
+   "pin": {
+    "lat": 50.523564,
+    "lon": 30.240317
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-23-1",
+   "label": "Irpin building 23 (made-up claim)",
+   "pin": {
+    "lat": 50.519878,
+    "lon": 30.243239
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-24-1",
+   "label": "Irpin building 24 (made-up claim)",
+   "pin": {
+    "lat": 50.52757,
+    "lon": 30.241772
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-25-1",
+   "label": "Irpin building 25 (made-up claim)",
+   "pin": {
+    "lat": 50.52176,
+    "lon": 30.249298
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-26-1",
+   "label": "Irpin building 26 (made-up claim)",
+   "pin": {
+    "lat": 50.535862,
+    "lon": 30.237639
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-27-1",
+   "label": "Irpin building 27 (made-up claim)",
+   "pin": {
+    "lat": 50.518856,
+    "lon": 30.243238
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-28-1",
+   "label": "Irpin building 28 (made-up claim)",
+   "pin": {
+    "lat": 50.524077,
+    "lon": 30.241239
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-29-1",
+   "label": "Irpin building 29 (made-up claim)",
+   "pin": {
+    "lat": 50.52628,
+    "lon": 30.235601
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-30-1",
+   "label": "Irpin building 30 (made-up claim)",
+   "pin": {
+    "lat": 50.520627,
+    "lon": 30.238334
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-31-1",
+   "label": "Irpin building 31 (made-up claim)",
+   "pin": {
+    "lat": 50.521558,
+    "lon": 30.239556
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-32-1",
+   "label": "Irpin building 32 (made-up claim)",
+   "pin": {
+    "lat": 50.518435,
+    "lon": 30.238389
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-33-1",
+   "label": "Irpin building 33 (made-up claim)",
+   "pin": {
+    "lat": 50.520725,
+    "lon": 30.246859
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-34-1",
+   "label": "Irpin building 34 (made-up claim)",
+   "pin": {
+    "lat": 50.536869,
+    "lon": 30.24455
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-35-1",
+   "label": "Irpin building 35 (made-up claim)",
+   "pin": {
+    "lat": 50.53228,
+    "lon": 30.237216
+   },
+   "claimed_date": "2022-03-10"
+  },
+  {
+   "claim_id": "demo-irpin-36-1",
+   "label": "Irpin building 36 (made-up claim)",
+   "pin": {
+    "lat": 50.520256,
+    "lon": 30.243587
+   },
+   "claimed_date": "2022-03-10"
+  }
+ ]
+}

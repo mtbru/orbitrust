@@ -1,0 +1,5 @@
+Siamese CNN, 18-ch (7 S2 + 2 S1) × (pre, post) @ 32×32, 10 m.
+From cassini-import/outputs/baseline_cnn_full.pt.
+Train: UKR1 + UKR2 UNOSAT points + OSM negatives; test: UKR6 Chernihiv.
+Commit at import: f55bd40 (branch computer-vision).
+Not S1-only — does NOT fit the S1-only adapter directly.

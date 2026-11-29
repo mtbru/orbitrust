@@ -1,0 +1,145 @@
+{
+  "$defs": {
+    "Pin": {
+      "description": "A point on the map in EPSG:4326.",
+      "properties": {
+        "lat": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lon": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Lon",
+          "type": "number"
+        }
+      },
+      "required": [
+        "lat",
+        "lon"
+      ],
+      "title": "Pin",
+      "type": "object"
+    }
+  },
+  "description": "What a check of one building on one date would fetch and cost,\nbefore it runs. Units are Sentinel Hub processing units.",
+  "properties": {
+    "centre": {
+      "$ref": "#/$defs/Pin"
+    },
+    "building_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Building Id"
+    },
+    "claimed_date": {
+      "format": "date",
+      "title": "Claimed Date",
+      "type": "string"
+    },
+    "cached": {
+      "title": "Cached",
+      "type": "boolean"
+    },
+    "example": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Example"
+    },
+    "needs_confirm": {
+      "title": "Needs Confirm",
+      "type": "boolean"
+    },
+    "passes_total": {
+      "title": "Passes Total",
+      "type": "integer"
+    },
+    "passes_to_fetch": {
+      "title": "Passes To Fetch",
+      "type": "integer"
+    },
+    "pictures_to_fetch": {
+      "title": "Pictures To Fetch",
+      "type": "integer"
+    },
+    "units_estimated": {
+      "title": "Units Estimated",
+      "type": "number"
+    },
+    "seconds_estimated": {
+      "title": "Seconds Estimated",
+      "type": "integer"
+    },
+    "units_used_month": {
+      "title": "Units Used Month",
+      "type": "number"
+    },
+    "units_budget_month": {
+      "title": "Units Budget Month",
+      "type": "number"
+    },
+    "units_left_month": {
+      "title": "Units Left Month",
+      "type": "number"
+    },
+    "units_check_limit": {
+      "title": "Units Check Limit",
+      "type": "number"
+    },
+    "allowed": {
+      "title": "Allowed",
+      "type": "boolean"
+    },
+    "refusal": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Refusal"
+    },
+    "usage_note": {
+      "title": "Usage Note",
+      "type": "string"
+    }
+  },
+  "required": [
+    "centre",
+    "claimed_date",
+    "cached",
+    "needs_confirm",
+    "passes_total",
+    "passes_to_fetch",
+    "pictures_to_fetch",
+    "units_estimated",
+    "seconds_estimated",
+    "units_used_month",
+    "units_budget_month",
+    "units_left_month",
+    "units_check_limit",
+    "allowed",
+    "usage_note"
+  ],
+  "title": "Estimate",
+  "type": "object"
+}

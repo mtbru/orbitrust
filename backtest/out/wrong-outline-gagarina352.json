@@ -1,0 +1,336 @@
+[
+ {
+  "key": "kharkiv_epicentr",
+  "name": "Epicentr K hypermarket, Kharkiv",
+  "event_utc": "2024-05-25T13:00:00Z",
+  "area_m2": 23503.3,
+  "cells": 43,
+  "passes": 37,
+  "valid_passes": 37,
+  "scorers": {
+   "bright": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.5733,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.0933,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.4,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "date_differs": 1,
+     "not_detectable": 17,
+     "supported": 1,
+     "inconclusive": 1
+    }
+   },
+   "departure": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.0133,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.56,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.6967,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 1,
+     "supported": 1
+    }
+   },
+   "departure_all": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.02,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.5267,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.79,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "supported": 1,
+     "inconclusive": 1
+    }
+   },
+   "departure_drop": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.0467,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.1733,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.3533,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "supported": 1
+    }
+   },
+   "departure_meanstd": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.0233,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.0233,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.85,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "supported": 1,
+     "inconclusive": 1
+    }
+   },
+   "departure_rss": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.0133,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.5267,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.7333,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 1,
+     "supported": 1
+    }
+   },
+   "departure_vv": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.0167,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.6667,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.7833,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 17,
+     "inconclusive": 2,
+     "supported": 1
+    }
+   },
+   "logratio": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.6367,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.3067,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.8233,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "inconclusive": 2,
+     "not_detectable": 17,
+     "supported": 1
+    }
+   },
+   "pixel": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 0.1033,
+       "state": "clean"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 0.7033,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.64,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "date_differs": 1
+    }
+   }
+  }
+ }
+]

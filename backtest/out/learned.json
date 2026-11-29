@@ -1,0 +1,883 @@
+[
+ {
+  "key": "kharkiv_epicentr",
+  "name": "Epicentr K hypermarket, Heroiv Pratsi St (now Neskorenykh St), Kharkiv",
+  "event_utc": "2024-05-25T13:00:00Z",
+  "area_m2": 11198.9,
+  "cells": 25,
+  "passes": 37,
+  "valid_passes": 37,
+  "scorers": {
+   "departure": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.78,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "cnn_c12": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.95,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "cnn_c14": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-05-29T15:29:34.766946+00:00"
+     ],
+     "same_track": [
+      "2024-05-24T15:21:23.038331+00:00",
+      "2024-06-05T15:21:22.468887+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 120.1,
+     "same_track_h": 288.0,
+     "first_after": {
+      "116": {
+       "time": "2024-05-29T15:29:34.766946+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "43": {
+       "time": "2024-06-05T15:21:22.468887+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.83,
+     "patches": 300,
+     "scored_passes": 37
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   }
+  }
+ },
+ {
+  "key": "mukachevo_flex",
+  "name": "Flex electronics plant, Mukachevo (main building)",
+  "event_utc": "2025-08-21T01:30:00Z",
+  "area_m2": 47060.0,
+  "cells": 83,
+  "passes": 125,
+  "valid_passes": 125,
+  "scorers": {
+   "departure": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2025-08-20T04:36:11.287160+00:00",
+      "2025-08-21T16:25:34.963573+00:00"
+     ],
+     "same_track": [
+      "2025-08-19T04:45:20.748964+00:00",
+      "2025-08-25T04:44:15.077466+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 35.8,
+     "same_track_h": 144.0,
+     "first_after": {
+      "102": {
+       "time": "2025-08-21T16:25:34.963573+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "29": {
+       "time": "2025-08-22T16:18:17.075566+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "153": {
+       "time": "2025-08-25T04:44:15.077466+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "80": {
+       "time": "2025-08-26T04:37:28.774278+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.96,
+     "patches": 300,
+     "scored_passes": 125
+    },
+    "early_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ]
+    },
+    "patches_as_claims": {
+     "not_detectable": 15,
+     "date_differs": 1,
+     "inconclusive": 4
+    }
+   },
+   "cnn_c12": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2025-08-20T04:36:11.287160+00:00",
+      "2025-08-21T16:25:34.963573+00:00"
+     ],
+     "same_track": [
+      "2025-08-19T04:45:20.748964+00:00",
+      "2025-08-25T04:44:15.077466+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 35.8,
+     "same_track_h": 144.0,
+     "first_after": {
+      "102": {
+       "time": "2025-08-21T16:25:34.963573+00:00",
+       "rank": 0.9967,
+       "state": "changed"
+      },
+      "29": {
+       "time": "2025-08-22T16:18:17.075566+00:00",
+       "rank": 0.99,
+       "state": "changed"
+      },
+      "153": {
+       "time": "2025-08-25T04:44:15.077466+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "80": {
+       "time": "2025-08-26T04:37:28.774278+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.9267,
+     "patches": 300,
+     "scored_passes": 125
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 15,
+     "inconclusive": 5
+    }
+   },
+   "cnn_c14": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2025-08-20T04:36:11.287160+00:00",
+      "2025-08-21T16:25:34.963573+00:00"
+     ],
+     "same_track": [
+      "2025-08-19T04:45:20.748964+00:00",
+      "2025-08-25T04:44:15.077466+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 35.8,
+     "same_track_h": 144.0,
+     "first_after": {
+      "102": {
+       "time": "2025-08-21T16:25:34.963573+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "29": {
+       "time": "2025-08-22T16:18:17.075566+00:00",
+       "rank": 0.9967,
+       "state": "changed"
+      },
+      "153": {
+       "time": "2025-08-25T04:44:15.077466+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "80": {
+       "time": "2025-08-26T04:37:28.774278+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.96,
+     "patches": 300,
+     "scored_passes": 125
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 17,
+     "inconclusive": 3
+    }
+   }
+  }
+ },
+ {
+  "key": "mariupol_theatre",
+  "name": "Drama Theatre, Mariupol",
+  "event_utc": "2022-03-16T08:00:00Z",
+  "area_m2": 2784.5,
+  "cells": 9,
+  "passes": 57,
+  "valid_passes": 38,
+  "scorers": {
+   "departure": {
+    "true_date": {
+     "verdict": "not_detectable",
+     "reasons": [],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "43": {
+       "time": "2022-03-24T15:20:21.233198+00:00",
+       "rank": 0.65,
+       "state": "clean"
+      },
+      "94": {
+       "time": "2022-03-28T03:39:55.542217+00:00",
+       "rank": 0.9667,
+       "state": "unclear"
+      }
+     },
+     "max_rank_before": 0.9667,
+     "patches": 300,
+     "scored_passes": 38
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 17,
+     "supported": 2,
+     "inconclusive": 1
+    }
+   },
+   "cnn_c12": {
+    "true_date": {
+     "verdict": "date_differs",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2022-04-05T15:20:21.317023+00:00",
+      "2022-04-09T03:39:55.675696+00:00"
+     ],
+     "same_track": [
+      "2022-03-28T03:39:55.542217+00:00",
+      "2022-04-09T03:39:55.675696+00:00"
+     ],
+     "contains_event": false,
+     "all_track_h": 84.3,
+     "same_track_h": 288.0,
+     "first_after": {
+      "43": {
+       "time": "2022-03-24T15:20:21.233198+00:00",
+       "rank": 0.6467,
+       "state": "clean"
+      },
+      "94": {
+       "time": "2022-03-28T03:39:55.542217+00:00",
+       "rank": 0.64,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.6867,
+     "patches": 300,
+     "scored_passes": 38
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "supported": 3,
+     "date_differs": 5,
+     "not_detectable": 10,
+     "inconclusive": 2
+    }
+   },
+   "cnn_c14": {
+    "true_date": {
+     "verdict": "date_differs",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2022-04-05T15:20:21.317023+00:00",
+      "2022-04-09T03:39:55.675696+00:00"
+     ],
+     "same_track": [
+      "2022-03-28T03:39:55.542217+00:00",
+      "2022-04-09T03:39:55.675696+00:00"
+     ],
+     "contains_event": false,
+     "all_track_h": 84.3,
+     "same_track_h": 288.0,
+     "first_after": {
+      "43": {
+       "time": "2022-03-24T15:20:21.233198+00:00",
+       "rank": 0.74,
+       "state": "clean"
+      },
+      "94": {
+       "time": "2022-03-28T03:39:55.542217+00:00",
+       "rank": 0.57,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.7633,
+     "patches": 300,
+     "scored_passes": 38
+    },
+    "early_date": {
+     "verdict": "date_differs",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "inconclusive": 2,
+     "date_differs": 9,
+     "not_detectable": 7,
+     "supported": 2
+    }
+   }
+  }
+ },
+ {
+  "key": "kremenchuk_amstor",
+  "name": "Amstor shopping centre, Kremenchuk",
+  "event_utc": "2022-06-27T12:50:00Z",
+  "area_m2": 11878.6,
+  "cells": 25,
+  "passes": 54,
+  "valid_passes": 54,
+  "scorers": {
+   "departure": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2022-06-26T15:37:18.762856+00:00",
+      "2022-06-30T03:56:05.226424+00:00"
+     ],
+     "same_track": [
+      "2022-06-23T04:04:13.974173+00:00",
+      "2022-07-05T04:04:14.619382+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 84.3,
+     "same_track_h": 288.0,
+     "first_after": {
+      "65": {
+       "time": "2022-06-30T03:56:05.226424+00:00",
+       "rank": 0.9967,
+       "state": "changed"
+      },
+      "138": {
+       "time": "2022-07-05T04:04:14.619382+00:00",
+       "rank": 0.9933,
+       "state": "changed"
+      },
+      "14": {
+       "time": "2022-07-20T15:37:20.101849+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.8667,
+     "patches": 300,
+     "scored_passes": 54
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "inconclusive": 1
+    }
+   },
+   "cnn_c12": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2022-06-26T15:37:18.762856+00:00",
+      "2022-06-30T03:56:05.226424+00:00"
+     ],
+     "same_track": [
+      "2022-06-23T04:04:13.974173+00:00",
+      "2022-07-05T04:04:14.619382+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 84.3,
+     "same_track_h": 288.0,
+     "first_after": {
+      "65": {
+       "time": "2022-06-30T03:56:05.226424+00:00",
+       "rank": 0.9967,
+       "state": "changed"
+      },
+      "138": {
+       "time": "2022-07-05T04:04:14.619382+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "14": {
+       "time": "2022-07-20T15:37:20.101849+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.9967,
+     "patches": 300,
+     "scored_passes": 54
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "date_differs": 1
+    }
+   },
+   "cnn_c14": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2022-06-26T15:37:18.762856+00:00",
+      "2022-07-05T04:04:14.619382+00:00"
+     ],
+     "same_track": [
+      "2022-06-23T04:04:13.974173+00:00",
+      "2022-07-05T04:04:14.619382+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 204.4,
+     "same_track_h": 288.0,
+     "first_after": {
+      "65": {
+       "time": "2022-06-30T03:56:05.226424+00:00",
+       "rank": 0.98,
+       "state": "unclear"
+      },
+      "138": {
+       "time": "2022-07-05T04:04:14.619382+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "14": {
+       "time": "2022-07-20T15:37:20.101849+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.9633,
+     "patches": 300,
+     "scored_passes": 54
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 19,
+     "inconclusive": 1
+    }
+   }
+  }
+ },
+ {
+  "key": "kyiv_retroville",
+  "name": "Retroville shopping centre, Kyiv",
+  "event_utc": "2022-03-20T20:45:00Z",
+  "area_m2": 82051.4,
+  "cells": 125,
+  "passes": 72,
+  "valid_passes": 55,
+  "scorers": {
+   "departure": {
+    "true_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ],
+     "warnings": [
+      "the tracks disagree on when the change happened"
+     ],
+     "all_track": null,
+     "same_track": [
+      "2022-03-20T15:54:18.804893+00:00",
+      "2022-04-01T15:54:18.964196+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": null,
+     "same_track_h": 288.0,
+     "first_after": {
+      "36": {
+       "time": "2022-03-24T04:11:51.635089+00:00",
+       "rank": 0.98,
+       "state": "unclear"
+      },
+      "87": {
+       "time": "2022-03-27T15:46:15.624613+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "160": {
+       "time": "2022-04-01T15:54:18.964196+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.8367,
+     "patches": 300,
+     "scored_passes": 55
+    },
+    "early_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ]
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 2
+    }
+   },
+   "cnn_c12": {
+    "true_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "36": {
+       "time": "2022-03-24T04:11:51.635089+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "87": {
+       "time": "2022-03-27T15:46:15.624613+00:00",
+       "rank": 0.25,
+       "state": "clean"
+      },
+      "160": {
+       "time": "2022-04-01T15:54:18.964196+00:00",
+       "rank": 0.0367,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.9433,
+     "patches": 300,
+     "scored_passes": 55
+    },
+    "early_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ]
+    },
+    "patches_as_claims": {
+     "not_detectable": 20
+    }
+   },
+   "cnn_c14": {
+    "true_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ],
+     "warnings": [],
+     "all_track": null,
+     "same_track": null,
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": null,
+     "first_after": {
+      "36": {
+       "time": "2022-03-24T04:11:51.635089+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "87": {
+       "time": "2022-03-27T15:46:15.624613+00:00",
+       "rank": 0.5767,
+       "state": "clean"
+      },
+      "160": {
+       "time": "2022-04-01T15:54:18.964196+00:00",
+       "rank": 0.21,
+       "state": "clean"
+      }
+     },
+     "max_rank_before": 0.86,
+     "patches": 300,
+     "scored_passes": 55
+    },
+    "early_date": {
+     "verdict": "supported",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 20
+    }
+   }
+  }
+ },
+ {
+  "key": "fontanka_riviera",
+  "name": "Riviera shopping centre, Fontanka near Odesa",
+  "event_utc": "2022-05-09T19:35:00Z",
+  "area_m2": 56884.3,
+  "cells": 88,
+  "passes": 70,
+  "valid_passes": 51,
+  "scorers": {
+   "departure": {
+    "true_date": {
+     "verdict": "supported",
+     "reasons": [],
+     "warnings": [],
+     "all_track": [
+      "2022-05-07T15:53:05.323648+00:00",
+      "2022-05-14T15:45:02.635813+00:00"
+     ],
+     "same_track": [
+      "2022-05-07T15:53:05.323648+00:00",
+      "2022-05-19T15:53:06.118551+00:00"
+     ],
+     "contains_event": true,
+     "all_track_h": 167.9,
+     "same_track_h": 288.0,
+     "first_after": {
+      "87": {
+       "time": "2022-05-14T15:45:02.635813+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "138": {
+       "time": "2022-05-18T04:05:01.108772+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "160": {
+       "time": "2022-05-19T15:53:06.118551+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 1.0,
+     "patches": 300,
+     "scored_passes": 51
+    },
+    "early_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "unconfirmed"
+     ]
+    },
+    "patches_as_claims": {
+     "not_detectable": 20
+    }
+   },
+   "cnn_c12": {
+    "true_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ],
+     "warnings": [
+      "the tracks disagree on when the change happened"
+     ],
+     "all_track": null,
+     "same_track": [
+      "2022-04-24T04:05:00.193304+00:00",
+      "2022-05-06T04:05:00.312986+00:00"
+     ],
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": 288.0,
+     "first_after": {
+      "87": {
+       "time": "2022-05-14T15:45:02.635813+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "138": {
+       "time": "2022-05-18T04:05:01.108772+00:00",
+       "rank": 0.99,
+       "state": "changed"
+      },
+      "160": {
+       "time": "2022-05-19T15:53:06.118551+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.9933,
+     "patches": 300,
+     "scored_passes": 51
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 17,
+     "inconclusive": 2,
+     "date_differs": 1
+    }
+   },
+   "cnn_c14": {
+    "true_date": {
+     "verdict": "inconclusive",
+     "reasons": [
+      "change_before"
+     ],
+     "warnings": [
+      "the tracks disagree on when the change happened"
+     ],
+     "all_track": null,
+     "same_track": [
+      "2022-04-24T04:05:00.193304+00:00",
+      "2022-05-06T04:05:00.312986+00:00"
+     ],
+     "contains_event": false,
+     "all_track_h": null,
+     "same_track_h": 288.0,
+     "first_after": {
+      "87": {
+       "time": "2022-05-14T15:45:02.635813+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "138": {
+       "time": "2022-05-18T04:05:01.108772+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      },
+      "160": {
+       "time": "2022-05-19T15:53:06.118551+00:00",
+       "rank": 1.0,
+       "state": "changed"
+      }
+     },
+     "max_rank_before": 0.9967,
+     "patches": 300,
+     "scored_passes": 51
+    },
+    "early_date": {
+     "verdict": "not_detectable",
+     "reasons": []
+    },
+    "patches_as_claims": {
+     "not_detectable": 18,
+     "inconclusive": 1,
+     "date_differs": 1
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,278 @@
+{
+  "centre": {
+    "lat": 50.02811,
+    "lon": 36.33462
+  },
+  "from_utc": "2024-04-15T00:00:00Z",
+  "to_utc": "2024-06-15T00:00:00Z",
+  "sentinel1": [
+    {
+      "time_utc": "2024-04-18T15:21:22.909557Z",
+      "platform": "S1A",
+      "rel_orbit": 43,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240418T152122_20240418T152147_053490_067DA1_E3D7_COG"
+    },
+    {
+      "time_utc": "2024-04-23T15:29:34.427822Z",
+      "platform": "S1A",
+      "rel_orbit": 116,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240423T152934_20240423T152959_053563_068088_54EB_COG"
+    },
+    {
+      "time_utc": "2024-04-30T15:21:23.157210Z",
+      "platform": "S1A",
+      "rel_orbit": 43,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240430T152123_20240430T152148_053665_06847B_9F8A_COG"
+    },
+    {
+      "time_utc": "2024-05-05T15:29:35.184804Z",
+      "platform": "S1A",
+      "rel_orbit": 116,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240505T152935_20240505T153000_053738_06876F_0380_COG"
+    },
+    {
+      "time_utc": "2024-05-12T15:21:23.092114Z",
+      "platform": "S1A",
+      "rel_orbit": 43,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240512T152123_20240512T152148_053840_068B13_DB64_COG"
+    },
+    {
+      "time_utc": "2024-05-17T15:29:35.165611Z",
+      "platform": "S1A",
+      "rel_orbit": 116,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240517T152935_20240517T153000_053913_068D93_E579_COG"
+    },
+    {
+      "time_utc": "2024-05-24T15:21:23.038331Z",
+      "platform": "S1A",
+      "rel_orbit": 43,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240524T152123_20240524T152148_054015_069114_40F4_COG"
+    },
+    {
+      "time_utc": "2024-05-29T15:29:34.766946Z",
+      "platform": "S1A",
+      "rel_orbit": 116,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240529T152934_20240529T152959_054088_0693A9_F5F5_COG"
+    },
+    {
+      "time_utc": "2024-06-05T15:21:22.468887Z",
+      "platform": "S1A",
+      "rel_orbit": 43,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240605T152122_20240605T152147_054190_06971E_F8BB_COG"
+    },
+    {
+      "time_utc": "2024-06-10T15:29:34.177244Z",
+      "platform": "S1A",
+      "rel_orbit": 116,
+      "direction": "ascending",
+      "product": "S1A_IW_GRDH_1SDV_20240610T152934_20240610T152959_054263_0699B4_ACD0_COG"
+    }
+  ],
+  "sentinel2": [
+    {
+      "time_utc": "2024-04-15T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240415T083559_N0510_R064_T37UCR_20240415T115602",
+      "cloud_cover_tile": 77.19,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-15T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240415T083559_N0510_R064_T36UYA_20240415T115602",
+      "cloud_cover_tile": 76.79,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-20T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240420T083601_N0510_R064_T37UCR_20240420T130353",
+      "cloud_cover_tile": 70.39,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-20T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240420T083601_N0510_R064_T36UYA_20240420T130353",
+      "cloud_cover_tile": 72.16,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-25T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240425T083559_N0510_R064_T37UCR_20240425T101058",
+      "cloud_cover_tile": 99.51,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-25T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240425T083559_N0510_R064_T36UYA_20240425T101058",
+      "cloud_cover_tile": 98.15,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-30T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240430T083601_N0510_R064_T37UCR_20240430T120153",
+      "cloud_cover_tile": 0.0,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-04-30T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240430T083601_N0510_R064_T36UYA_20240430T120153",
+      "cloud_cover_tile": 0.0,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-05T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240505T083559_N0510_R064_T37UCR_20240505T101538",
+      "cloud_cover_tile": 20.17,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-05T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240505T083559_N0510_R064_T36UYA_20240505T101538",
+      "cloud_cover_tile": 23.07,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-10T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240510T083601_N0510_R064_T37UCR_20240510T115800",
+      "cloud_cover_tile": 1.64,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-10T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240510T083601_N0510_R064_T36UYA_20240510T115800",
+      "cloud_cover_tile": 2.44,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-15T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240515T083559_N0510_R064_T37UCR_20240515T112117",
+      "cloud_cover_tile": 96.05,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-15T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240515T083559_N0510_R064_T36UYA_20240515T112117",
+      "cloud_cover_tile": 94.16,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-20T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240520T083601_N0510_R064_T37UCR_20240520T125549",
+      "cloud_cover_tile": 60.63,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-20T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240520T083601_N0510_R064_T36UYA_20240520T125549",
+      "cloud_cover_tile": 55.81,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-25T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240525T083559_N0510_R064_T37UCR_20240525T100912",
+      "cloud_cover_tile": 0.08,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-25T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240525T083559_N0510_R064_T36UYA_20240525T100912",
+      "cloud_cover_tile": 0.11,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-30T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240530T083601_N0510_R064_T37UCR_20240530T121207",
+      "cloud_cover_tile": 13.75,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-05-30T08:36:01.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240530T083601_N0510_R064_T36UYA_20240530T121207",
+      "cloud_cover_tile": 24.68,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-06-04T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240604T083559_N0510_R064_T37UCR_20240604T101420",
+      "cloud_cover_tile": 70.79,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-06-04T08:35:59.024000Z",
+      "platform": "sentinel-2b",
+      "product": "S2B_MSIL2A_20240604T083559_N0510_R064_T36UYA_20240604T101420",
+      "cloud_cover_tile": 69.9,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-06-09T08:36:11.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240609T083611_N0510_R064_T37UCR_20240609T130354",
+      "cloud_cover_tile": 19.79,
+      "cloud_share_chip": null,
+      "used_for": null
+    },
+    {
+      "time_utc": "2024-06-09T08:36:11.024000Z",
+      "platform": "sentinel-2a",
+      "product": "S2A_MSIL2A_20240609T083611_N0510_R064_T36UYA_20240609T130354",
+      "cloud_cover_tile": 21.05,
+      "cloud_share_chip": null,
+      "used_for": null
+    }
+  ],
+  "passes_per_track": {
+    "043 ascending": 5,
+    "116 ascending": 5
+  }
+}

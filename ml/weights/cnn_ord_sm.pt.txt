@@ -1,0 +1,18 @@
+cnn_ord_sm: 5-class softmax ordinal head on orbitrust.learned.Net
+backbone. Same 11 by 11 signed VV/VH departure windows as cnn_c12,
+built by ml/learned/build_windows_ordinal.py (ORBITRUST_DATA=/tmp/orb_data
+over ml/vision/labels/unosat/).
+Ordered classes (0 lowest, 4 highest):
+  0 undamaged  (UNOSAT class 0, 'before' windows at labelled points)
+  1 possible   (UNOSAT class 4)
+  2 moderate   (UNOSAT class 3)
+  3 severe     (UNOSAT class 2)
+  4 destroyed  (UNOSAT class 1)
+Head: nn.Linear(WIDTH, 5); loss: weighted cross-entropy.
+Split: prototype subset — train ['UKR10', 'UKR4', 'UKR5', 'UKR16'],
+validation ['UKR13']; test areas never read.
+Train 8777 windows; best validation mean-AUC 0.7562 across 4 thresholds
+(P(>=possible) 0.80, P(>=moderate) 0.80, P(>=severe) 0.76,
+P(destroyed only) 0.66); 30 epochs in 84.9 s on cpu; commit 6d7d429.
+Prototype only: not wired into engine.damage(); score via
+scripts/score_ordinal.py which gates on cnn_c12 rank >= 0.95 per pass.

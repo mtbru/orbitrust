@@ -1,0 +1,5 @@
+# tests and style checks
+pytest>=8.3
+ruff>=0.8
+pycodestyle>=2.12
+black>=24.10

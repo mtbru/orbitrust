@@ -1,0 +1,218 @@
+{
+  "$defs": {
+    "BacktestCase": {
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "event_date": {
+          "format": "date",
+          "title": "Event Date",
+          "type": "string"
+        },
+        "verdict": {
+          "anyOf": [
+            {
+              "enum": [
+                "supported",
+                "date_differs",
+                "not_detectable",
+                "inconclusive"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verdict"
+        },
+        "all_track_hours": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "All Track Hours"
+        },
+        "same_track_hours": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Same Track Hours"
+        },
+        "contains_date": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contains Date"
+        },
+        "status": {
+          "default": "",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "name",
+        "event_date"
+      ],
+      "title": "BacktestCase",
+      "type": "object"
+    },
+    "ScorerScore": {
+      "description": "Detection numbers of one scorer on one held-out split.",
+      "properties": {
+        "scorer": {
+          "title": "Scorer",
+          "type": "string"
+        },
+        "split": {
+          "title": "Split",
+          "type": "string"
+        },
+        "n_damaged": {
+          "title": "N Damaged",
+          "type": "integer"
+        },
+        "n_undamaged": {
+          "title": "N Undamaged",
+          "type": "integer"
+        },
+        "precision": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Precision"
+        },
+        "recall": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Recall"
+        },
+        "false_alarm_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "False Alarm Rate"
+        },
+        "median_bracket_hours": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Median Bracket Hours"
+        }
+      },
+      "required": [
+        "scorer",
+        "split",
+        "n_damaged",
+        "n_undamaged"
+      ],
+      "title": "ScorerScore",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "generated_utc": {
+      "format": "date-time",
+      "title": "Generated Utc",
+      "type": "string"
+    },
+    "scorer": {
+      "title": "Scorer",
+      "type": "string"
+    },
+    "cases": {
+      "items": {
+        "$ref": "#/$defs/BacktestCase"
+      },
+      "title": "Cases",
+      "type": "array"
+    },
+    "summary": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Summary",
+      "type": "object"
+    },
+    "comparison": {
+      "items": {
+        "$ref": "#/$defs/ScorerScore"
+      },
+      "title": "Comparison",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_utc",
+    "scorer",
+    "cases",
+    "summary",
+    "comparison"
+  ],
+  "title": "BacktestReport",
+  "type": "object"
+}
